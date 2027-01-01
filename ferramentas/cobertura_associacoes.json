@@ -1,0 +1,926 @@
+{
+ "descricao": "Situação de cada código ligado aos cursos, em Minas Gerais. 'com registros': há dados. 'sem registros': a base cobre o código e o total é zero. 'fora da extração': a base usada não traz o código, portanto não há dado (não é zero). Cursos em semLigacao não têm código por decisão metodológica.",
+ "cbo": {
+  "142330": {
+   "vinculosRAIS": 12368,
+   "situacao": "com registros"
+  },
+  "142355": {
+   "vinculosRAIS": 446,
+   "situacao": "com registros"
+  },
+  "211220": {
+   "vinculosRAIS": 262,
+   "situacao": "com registros"
+  },
+  "212310": {
+   "vinculosRAIS": 532,
+   "situacao": "com registros"
+  },
+  "212405": {
+   "vinculosRAIS": 25797,
+   "situacao": "com registros"
+  },
+  "262410": {
+   "vinculosRAIS": 3346,
+   "situacao": "com registros"
+  },
+  "262425": {
+   "vinculosRAIS": 280,
+   "situacao": "com registros"
+  },
+  "311505": {
+   "vinculosRAIS": 1679,
+   "situacao": "com registros"
+  },
+  "313220": {
+   "vinculosRAIS": 4692,
+   "situacao": "com registros"
+  },
+  "313305": {
+   "vinculosRAIS": 461,
+   "situacao": "com registros"
+  },
+  "317105": {
+   "vinculosRAIS": 416,
+   "situacao": "com registros"
+  },
+  "317110": {
+   "vinculosRAIS": 6773,
+   "situacao": "com registros"
+  },
+  "317120": {
+   "vinculosRAIS": 153,
+   "situacao": "com registros"
+  },
+  "317205": {
+   "vinculosRAIS": 2659,
+   "situacao": "com registros"
+  },
+  "317210": {
+   "vinculosRAIS": 8150,
+   "situacao": "com registros"
+  },
+  "318810": {
+   "vinculosRAIS": 455,
+   "situacao": "com registros"
+  },
+  "322130": {
+   "vinculosRAIS": 1255,
+   "situacao": "com registros"
+  },
+  "322205": {
+   "vinculosRAIS": 109943,
+   "situacao": "com registros"
+  },
+  "322210": {
+   "vinculosRAIS": 1193,
+   "situacao": "com registros"
+  },
+  "322215": {
+   "vinculosRAIS": 1747,
+   "situacao": "com registros"
+  },
+  "322230": {
+   "vinculosRAIS": 13185,
+   "situacao": "com registros"
+  },
+  "325115": {
+   "vinculosRAIS": 1709,
+   "situacao": "com registros"
+  },
+  "325210": {
+   "vinculosRAIS": 512,
+   "situacao": "com registros"
+  },
+  "351105": {
+   "vinculosRAIS": 2260,
+   "situacao": "com registros"
+  },
+  "351305": {
+   "vinculosRAIS": 5513,
+   "situacao": "com registros"
+  },
+  "351315": {
+   "vinculosRAIS": 349,
+   "situacao": "com registros"
+  },
+  "353210": {
+   "vinculosRAIS": 41,
+   "situacao": "com registros"
+  },
+  "353215": {
+   "vinculosRAIS": 5,
+   "situacao": "com registros"
+  },
+  "354125": {
+   "vinculosRAIS": 18968,
+   "situacao": "com registros"
+  },
+  "354130": {
+   "vinculosRAIS": 3290,
+   "situacao": "com registros"
+  },
+  "372205": {
+   "vinculosRAIS": 5551,
+   "situacao": "com registros"
+  },
+  "375110": {
+   "vinculosRAIS": 79,
+   "situacao": "com registros"
+  },
+  "375115": {
+   "vinculosRAIS": 287,
+   "situacao": "com registros"
+  },
+  "375125": {
+   "vinculosRAIS": 41,
+   "situacao": "com registros"
+  },
+  "411005": {
+   "vinculosRAIS": 235525,
+   "situacao": "com registros"
+  },
+  "411010": {
+   "vinculosRAIS": 236026,
+   "situacao": "com registros"
+  },
+  "411030": {
+   "vinculosRAIS": 8691,
+   "situacao": "com registros"
+  },
+  "411050": {
+   "vinculosRAIS": 653,
+   "situacao": "com registros"
+  },
+  "413110": {
+   "vinculosRAIS": 22245,
+   "situacao": "com registros"
+  },
+  "414105": {
+   "vinculosRAIS": 41445,
+   "situacao": "com registros"
+  },
+  "414110": {
+   "vinculosRAIS": 20816,
+   "situacao": "com registros"
+  },
+  "414120": {
+   "vinculosRAIS": 4810,
+   "situacao": "com registros"
+  },
+  "414125": {
+   "vinculosRAIS": 16927,
+   "situacao": "com registros"
+  },
+  "414135": {
+   "vinculosRAIS": 10020,
+   "situacao": "com registros"
+  },
+  "414140": {
+   "vinculosRAIS": 30169,
+   "situacao": "com registros"
+  },
+  "421125": {
+   "vinculosRAIS": 107725,
+   "situacao": "com registros"
+  },
+  "421310": {
+   "vinculosRAIS": 4369,
+   "situacao": "com registros"
+  },
+  "422105": {
+   "vinculosRAIS": 64784,
+   "situacao": "com registros"
+  },
+  "422120": {
+   "vinculosRAIS": 5345,
+   "situacao": "com registros"
+  },
+  "511405": {
+   "vinculosRAIS": 129,
+   "situacao": "com registros"
+  },
+  "511505": {
+   "vinculosRAIS": 27,
+   "situacao": "com registros"
+  },
+  "513205": {
+   "vinculosRAIS": 51318,
+   "situacao": "com registros"
+  },
+  "513315": {
+   "vinculosRAIS": 10569,
+   "situacao": "com registros"
+  },
+  "513405": {
+   "vinculosRAIS": 18584,
+   "situacao": "com registros"
+  },
+  "513420": {
+   "vinculosRAIS": 2803,
+   "situacao": "com registros"
+  },
+  "513440": {
+   "vinculosRAIS": 1942,
+   "situacao": "com registros"
+  },
+  "513610": {
+   "vinculosRAIS": 2701,
+   "situacao": "com registros"
+  },
+  "515105": {
+   "vinculosRAIS": 34988,
+   "situacao": "com registros"
+  },
+  "516105": {
+   "vinculosRAIS": 44,
+   "situacao": "com registros"
+  },
+  "516110": {
+   "vinculosRAIS": 963,
+   "situacao": "com registros"
+  },
+  "516120": {
+   "vinculosRAIS": 131,
+   "situacao": "com registros"
+  },
+  "516125": {
+   "vinculosRAIS": 46,
+   "situacao": "com registros"
+  },
+  "516140": {
+   "vinculosRAIS": 0,
+   "situacao": "sem registros"
+  },
+  "516210": {
+   "vinculosRAIS": 13007,
+   "situacao": "com registros"
+  },
+  "516220": {
+   "vinculosRAIS": 3191,
+   "situacao": "com registros"
+  },
+  "521105": {
+   "vinculosRAIS": 14891,
+   "situacao": "com registros"
+  },
+  "521110": {
+   "vinculosRAIS": 218052,
+   "situacao": "com registros"
+  },
+  "521115": {
+   "vinculosRAIS": 22676,
+   "situacao": "com registros"
+  },
+  "521125": {
+   "vinculosRAIS": 62125,
+   "situacao": "com registros"
+  },
+  "521130": {
+   "vinculosRAIS": 24372,
+   "situacao": "com registros"
+  },
+  "521140": {
+   "vinculosRAIS": 84939,
+   "situacao": "com registros"
+  },
+  "732130": {
+   "vinculosRAIS": 4016,
+   "situacao": "com registros"
+  },
+  "763010": {
+   "vinculosRAIS": 3405,
+   "situacao": "com registros"
+  },
+  "763015": {
+   "vinculosRAIS": 920,
+   "situacao": "com registros"
+  },
+  "763210": {
+   "vinculosRAIS": 17687,
+   "situacao": "com registros"
+  },
+  "763215": {
+   "vinculosRAIS": 12922,
+   "situacao": "com registros"
+  },
+  "848310": {
+   "vinculosRAIS": 6493,
+   "situacao": "com registros"
+  }
+ },
+ "cnae": {
+  "1091101": {
+   "estabelecimentos": 5109,
+   "situacao": "com registros"
+  },
+  "1091102": {
+   "estabelecimentos": 22947,
+   "situacao": "com registros"
+  },
+  "1093701": {
+   "estabelecimentos": 833,
+   "situacao": "com registros"
+  },
+  "1093702": {
+   "estabelecimentos": 279,
+   "situacao": "com registros"
+  },
+  "1094500": {
+   "estabelecimentos": 1734,
+   "situacao": "com registros"
+  },
+  "1096100": {
+   "estabelecimentos": 3645,
+   "situacao": "com registros"
+  },
+  "1411801": {
+   "estabelecimentos": 2161,
+   "situacao": "com registros"
+  },
+  "1411802": {
+   "estabelecimentos": 822,
+   "situacao": "com registros"
+  },
+  "1412601": {
+   "estabelecimentos": 16987,
+   "situacao": "com registros"
+  },
+  "1412602": {
+   "estabelecimentos": 12636,
+   "situacao": "com registros"
+  },
+  "1412603": {
+   "estabelecimentos": 4278,
+   "situacao": "com registros"
+  },
+  "3811400": {
+   "estabelecimentos": 2496,
+   "situacao": "com registros"
+  },
+  "3831999": {
+   "estabelecimentos": 743,
+   "situacao": "com registros"
+  },
+  "3832700": {
+   "estabelecimentos": 748,
+   "situacao": "com registros"
+  },
+  "3839499": {
+   "estabelecimentos": 745,
+   "situacao": "com registros"
+  },
+  "4611700": {
+   "estabelecimentos": 977,
+   "situacao": "com registros"
+  },
+  "4612500": {
+   "estabelecimentos": 890,
+   "situacao": "com registros"
+  },
+  "4613300": {
+   "estabelecimentos": 1583,
+   "situacao": "com registros"
+  },
+  "4614100": {
+   "estabelecimentos": 405,
+   "situacao": "com registros"
+  },
+  "4615000": {
+   "estabelecimentos": 465,
+   "situacao": "com registros"
+  },
+  "4616800": {
+   "estabelecimentos": 1583,
+   "situacao": "com registros"
+  },
+  "4617600": {
+   "estabelecimentos": 2402,
+   "situacao": "com registros"
+  },
+  "4618401": {
+   "estabelecimentos": 858,
+   "situacao": "com registros"
+  },
+  "4618402": {
+   "estabelecimentos": 249,
+   "situacao": "com registros"
+  },
+  "4618403": {
+   "estabelecimentos": 32,
+   "situacao": "com registros"
+  },
+  "4618499": {
+   "estabelecimentos": 2201,
+   "situacao": "com registros"
+  },
+  "4619200": {
+   "estabelecimentos": 10199,
+   "situacao": "com registros"
+  },
+  "4711301": {
+   "estabelecimentos": 503,
+   "situacao": "com registros"
+  },
+  "4711302": {
+   "estabelecimentos": 6221,
+   "situacao": "com registros"
+  },
+  "4712100": {
+   "estabelecimentos": 41233,
+   "situacao": "com registros"
+  },
+  "4713002": {
+   "estabelecimentos": 4336,
+   "situacao": "com registros"
+  },
+  "4713004": {
+   "estabelecimentos": 729,
+   "situacao": "com registros"
+  },
+  "4713005": {
+   "estabelecimentos": 4,
+   "situacao": "com registros"
+  },
+  "4721102": {
+   "estabelecimentos": 10733,
+   "situacao": "com registros"
+  },
+  "4771701": {
+   "estabelecimentos": 11395,
+   "situacao": "com registros"
+  },
+  "4771702": {
+   "estabelecimentos": 876,
+   "situacao": "com registros"
+  },
+  "5211701": {
+   "estabelecimentos": 870,
+   "situacao": "com registros"
+  },
+  "5211799": {
+   "estabelecimentos": 777,
+   "situacao": "com registros"
+  },
+  "5250804": {
+   "estabelecimentos": 472,
+   "situacao": "com registros"
+  },
+  "5510801": {
+   "estabelecimentos": 4800,
+   "situacao": "com registros"
+  },
+  "5510802": {
+   "estabelecimentos": 136,
+   "situacao": "com registros"
+  },
+  "5510803": {
+   "estabelecimentos": 553,
+   "situacao": "com registros"
+  },
+  "5590601": {
+   "estabelecimentos": 174,
+   "situacao": "com registros"
+  },
+  "5590603": {
+   "estabelecimentos": 848,
+   "situacao": "com registros"
+  },
+  "5590699": {
+   "estabelecimentos": 4396,
+   "situacao": "com registros"
+  },
+  "5611201": {
+   "estabelecimentos": 39668,
+   "situacao": "com registros"
+  },
+  "5611203": {
+   "estabelecimentos": 53532,
+   "situacao": "com registros"
+  },
+  "5611204": {
+   "estabelecimentos": 21332,
+   "situacao": "com registros"
+  },
+  "5611205": {
+   "estabelecimentos": 12308,
+   "situacao": "com registros"
+  },
+  "5620101": {
+   "estabelecimentos": 5471,
+   "situacao": "com registros"
+  },
+  "5620102": {
+   "estabelecimentos": 5712,
+   "situacao": "com registros"
+  },
+  "5620103": {
+   "estabelecimentos": 938,
+   "situacao": "com registros"
+  },
+  "5620104": {
+   "estabelecimentos": 38622,
+   "situacao": "com registros"
+  },
+  "6110803": {
+   "estabelecimentos": 2415,
+   "situacao": "com registros"
+  },
+  "6190601": {
+   "estabelecimentos": 702,
+   "situacao": "com registros"
+  },
+  "6201501": {
+   "estabelecimentos": 6220,
+   "situacao": "com registros"
+  },
+  "6201502": {
+   "estabelecimentos": 460,
+   "situacao": "com registros"
+  },
+  "6202300": {
+   "estabelecimentos": 3384,
+   "situacao": "com registros"
+  },
+  "6203100": {
+   "estabelecimentos": 2246,
+   "situacao": "com registros"
+  },
+  "6204000": {
+   "estabelecimentos": 6114,
+   "situacao": "com registros"
+  },
+  "6209100": {
+   "estabelecimentos": 6428,
+   "situacao": "com registros"
+  },
+  "6311900": {
+   "estabelecimentos": 1658,
+   "situacao": "com registros"
+  },
+  "6319400": {
+   "estabelecimentos": 2551,
+   "situacao": "com registros"
+  },
+  "6619302": {
+   "estabelecimentos": 871,
+   "situacao": "com registros"
+  },
+  "6920601": {
+   "estabelecimentos": 11919,
+   "situacao": "com registros"
+  },
+  "7020400": {
+   "estabelecimentos": 16729,
+   "situacao": "com registros"
+  },
+  "7311400": {
+   "estabelecimentos": 2789,
+   "situacao": "com registros"
+  },
+  "7319002": {
+   "estabelecimentos": 87993,
+   "situacao": "com registros"
+  },
+  "7319003": {
+   "estabelecimentos": 4307,
+   "situacao": "com registros"
+  },
+  "7410202": {
+   "estabelecimentos": 471,
+   "situacao": "com registros"
+  },
+  "7410299": {
+   "estabelecimentos": 552,
+   "situacao": "com registros"
+  },
+  "7490101": {
+   "estabelecimentos": 413,
+   "situacao": "com registros"
+  },
+  "7810800": {
+   "estabelecimentos": 627,
+   "situacao": "com registros"
+  },
+  "7820500": {
+   "estabelecimentos": 305,
+   "situacao": "com registros"
+  },
+  "7911200": {
+   "estabelecimentos": 8449,
+   "situacao": "com registros"
+  },
+  "7912100": {
+   "estabelecimentos": 1223,
+   "situacao": "com registros"
+  },
+  "7990200": {
+   "estabelecimentos": 1149,
+   "situacao": "com registros"
+  },
+  "8211300": {
+   "estabelecimentos": 30681,
+   "situacao": "com registros"
+  },
+  "8219999": {
+   "estabelecimentos": 61156,
+   "situacao": "com registros"
+  },
+  "8291100": {
+   "estabelecimentos": 6903,
+   "situacao": "com registros"
+  },
+  "8610101": {
+   "estabelecimentos": 2296,
+   "situacao": "com registros"
+  },
+  "8610102": {
+   "estabelecimentos": 6158,
+   "situacao": "com registros"
+  },
+  "8650001": {
+   "estabelecimentos": 1063,
+   "situacao": "com registros"
+  },
+  "8650002": {
+   "estabelecimentos": 1606,
+   "situacao": "com registros"
+  },
+  "8711502": {
+   "estabelecimentos": 1321,
+   "situacao": "com registros"
+  },
+  "8712300": {
+   "estabelecimentos": 16015,
+   "situacao": "com registros"
+  },
+  "9511800": {
+   "estabelecimentos": 15906,
+   "situacao": "com registros"
+  },
+  "9602501": {
+   "estabelecimentos": 112714,
+   "situacao": "com registros"
+  },
+  "9602502": {
+   "estabelecimentos": 42427,
+   "situacao": "com registros"
+  }
+ },
+ "inep": {
+  "1001": {
+   "matriculas": 2551,
+   "situacao": "com registros"
+  },
+  "1005": {
+   "matriculas": 109,
+   "situacao": "com registros"
+  },
+  "1006": {
+   "matriculas": 36628,
+   "situacao": "com registros"
+  },
+  "1008": {
+   "matriculas": 3971,
+   "situacao": "com registros"
+  },
+  "1009": {
+   "matriculas": 3577,
+   "situacao": "com registros"
+  },
+  "1016": {
+   "matriculas": 2897,
+   "situacao": "com registros"
+  },
+  "1018": {
+   "matriculas": 572,
+   "situacao": "com registros"
+  },
+  "1029": {
+   "matriculas": 377,
+   "situacao": "com registros"
+  },
+  "2037": {
+   "matriculas": 338,
+   "situacao": "com registros"
+  },
+  "4050": {
+   "matriculas": 18262,
+   "situacao": "com registros"
+  },
+  "4051": {
+   "matriculas": 466,
+   "situacao": "com registros"
+  },
+  "4053": {
+   "matriculas": 2818,
+   "situacao": "com registros"
+  },
+  "4055": {
+   "matriculas": 198,
+   "situacao": "com registros"
+  },
+  "4056": {
+   "matriculas": 13324,
+   "situacao": "com registros"
+  },
+  "4057": {
+   "matriculas": 1808,
+   "situacao": "com registros"
+  },
+  "4059": {
+   "matriculas": 4031,
+   "situacao": "com registros"
+  },
+  "4060": {
+   "matriculas": 75,
+   "situacao": "com registros"
+  },
+  "4065": {
+   "matriculas": 1124,
+   "situacao": "com registros"
+  },
+  "5067": {
+   "matriculas": 184,
+   "situacao": "com registros"
+  },
+  "5069": {
+   "matriculas": 346,
+   "situacao": "com registros"
+  },
+  "5070": {
+   "matriculas": 337,
+   "situacao": "com registros"
+  },
+  "6073": {
+   "matriculas": 36452,
+   "situacao": "com registros"
+  },
+  "6074": {
+   "matriculas": 3876,
+   "situacao": "com registros"
+  },
+  "6075": {
+   "matriculas": 340,
+   "situacao": "com registros"
+  },
+  "6077": {
+   "matriculas": 444,
+   "situacao": "com registros"
+  },
+  "6081": {
+   "matriculas": 89,
+   "situacao": "com registros"
+  },
+  "6082": {
+   "matriculas": 13349,
+   "situacao": "com registros"
+  },
+  "9125": {
+   "matriculas": 33,
+   "situacao": "com registros"
+  },
+  "10134": {
+   "matriculas": 395,
+   "situacao": "com registros"
+  },
+  "10145": {
+   "matriculas": 181,
+   "situacao": "com registros"
+  },
+  "10146": {
+   "matriculas": 40,
+   "situacao": "com registros"
+  },
+  "10150": {
+   "matriculas": 195,
+   "situacao": "com registros"
+  },
+  "10158": {
+   "matriculas": 246,
+   "situacao": "com registros"
+  },
+  "11170": {
+   "matriculas": 308,
+   "situacao": "com registros"
+  }
+ },
+ "semLigacao": {
+  "cbo": [
+   "Rotinas de Departamento Pessoal",
+   "Gestão Financeira",
+   "Práticas Contábeis",
+   "Custos e Formação de Preços",
+   "Libras para Iniciantes",
+   "Loja Virtual e Comércio Eletrônico",
+   "Técnicas de Negociação em Vendas",
+   "Marketing Digital na Prática",
+   "Primeiros Socorros",
+   "Cuidados com Feridas e Curativos",
+   "Administração Segura de Medicamentos",
+   "Visagismo e Imagem Pessoal",
+   "Maquiagem Avançada",
+   "Cuidados e Tratamentos Capilares",
+   "Painéis e Análise de Dados",
+   "Desenvolvimento de Aplicações Web",
+   "Introdução à Segurança Digital",
+   "Lógica de Programação",
+   "Higiene e Segurança dos Alimentos",
+   "Cozinha Regional Mineira",
+   "Introdução ao Serviço de Vinhos",
+   "Planejamento e Custo de Cardápios",
+   "Criação de Roteiros de Viagem",
+   "Turismo Receptivo",
+   "Agenciamento de Viagens",
+   "Ecoturismo e Turismo Cultural",
+   "Governança em Hotelaria",
+   "Administração Hoteleira",
+   "Produção de Pães Artesanais",
+   "Chocolataria Artesanal",
+   "Bolos e Tortas para Iniciantes",
+   "Técnicas de Pizzaria",
+   "Massas Frescas Artesanais",
+   "Costura de Malhas",
+   "Modelagem Digital de Vestuário",
+   "Consultoria de Imagem",
+   "Comunicação Digital para Marcas"
+  ],
+  "cnae": [
+   "Diversidade e Inclusão no Trabalho",
+   "Agente Comunitário de Saúde"
+  ],
+  "inep": [
+   "Assistente Administrativo",
+   "Assistente Financeiro",
+   "Assistente de Recursos Humanos",
+   "Assistente de Logística",
+   "Aprendizagem Profissional de Qualificação em Serviços Administrativos",
+   "Aprendizagem Profissional Técnica em Logística",
+   "Diversidade e Inclusão no Trabalho",
+   "Empreendedorismo e Inovação",
+   "Inteligência Artificial na Análise de Crédito",
+   "Rotinas de Departamento Pessoal",
+   "Gestão Financeira",
+   "Práticas Contábeis",
+   "Custos e Formação de Preços",
+   "Operador de Caixa",
+   "Inteligência Artificial no Varejo",
+   "Inovação em Canais de Venda",
+   "Estoquista",
+   "Promotor de Vendas",
+   "Aprendizagem Profissional de Qualificação em Serviços de Vendas",
+   "Aprendizagem Profissional de Qualificação em Operações de Varejo",
+   "Loja Virtual e Comércio Eletrônico",
+   "Técnicas de Negociação em Vendas",
+   "Atendente de Farmácia",
+   "Primeiros Socorros",
+   "Cuidados com Feridas e Curativos",
+   "Administração Segura de Medicamentos",
+   "Especialização Técnica em Enfermagem do Trabalho",
+   "Especialização Técnica de Enfermagem em Urgência e Emergência",
+   "Cabeleireiro",
+   "Barbeiro",
+   "Manicure e Pedicure",
+   "Maquiador",
+   "Visagismo e Imagem Pessoal",
+   "Maquiagem Avançada",
+   "Cuidados e Tratamentos Capilares",
+   "Introdução ao Aprendizado de Máquina",
+   "Administrador de Redes",
+   "Operador de Computador",
+   "Aprendizagem Profissional Técnica em Informática",
+   "Painéis e Análise de Dados",
+   "Desenvolvimento de Aplicações Web",
+   "Introdução à Segurança Digital",
+   "Lógica de Programação",
+   "Garçom",
+   "Barista",
+   "Bartender",
+   "Pizzaiolo",
+   "Higiene e Segurança dos Alimentos",
+   "Cozinha Regional Mineira",
+   "Introdução ao Serviço de Vinhos",
+   "Planejamento e Custo de Cardápios",
+   "Condutor de Turismo de Aventura",
+   "Criação de Roteiros de Viagem",
+   "Turismo Receptivo",
+   "Agenciamento de Viagens",
+   "Ecoturismo e Turismo Cultural",
+   "Camareira(o) de Hotel",
+   "Governança em Hotelaria",
+   "Administração Hoteleira",
+   "Produção de Pães Artesanais",
+   "Chocolataria Artesanal",
+   "Bolos e Tortas para Iniciantes",
+   "Técnicas de Pizzaria",
+   "Massas Frescas Artesanais",
+   "Moda, Inovação e Tendências",
+   "Costura de Malhas",
+   "Modelagem Digital de Vestuário",
+   "Consultoria de Imagem",
+   "Vitrinista",
+   "Comunicação Digital para Marcas"
+  ]
+ }
+}

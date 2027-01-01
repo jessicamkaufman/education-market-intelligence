@@ -1,0 +1,1097 @@
+{
+ "semente": 20261231,
+ "modelos": {
+  "matriculas": {
+   "n": 34,
+   "a": -1.929341677,
+   "b": 0.7579349824,
+   "erro_padrao_b": 0.07888447791,
+   "erro_padrao_hc3_b": 0.07399561268,
+   "ic95_b": [
+    0.597252559,
+    0.9186174057
+   ],
+   "r2": 0.7425931396,
+   "r2_fora": 0.7127892137,
+   "erro_mediano_pct": 24.28032466,
+   "erro_mediano_pct_sobre_observado": 26.07448325,
+   "erro_residual": 0.3593548059,
+   "breusch_pagan_p": 0.8617916862,
+   "shapiro_p": 0.04539707841,
+   "influentes_cook_maior_4_n": [
+    "Juiz de Fora"
+   ],
+   "b_sem_influentes": 0.8089636008,
+   "r2_sem_influentes": 0.785433793,
+   "casos": [
+    {
+     "nome": "Belo Horizonte",
+     "x": 14.49898965,
+     "y": 9.178333576,
+     "ajustado": 9.05994979,
+     "previsto_sem_o_caso": 8.989769452,
+     "alavancagem": 0.3721828745,
+     "cook": 0.05123864167
+    },
+    {
+     "nome": "Uberlândia",
+     "x": 13.29019039,
+     "y": 8.160803921,
+     "ajustado": 8.143758545,
+     "previsto_sem_o_caso": 8.141168989,
+     "alavancagem": 0.1318851376,
+     "cook": 0.0001968691796
+    },
+    {
+     "nome": "Contagem",
+     "x": 13.15956089,
+     "y": 8.133587418,
+     "ajustado": 8.044749875,
+     "previsto_sem_o_caso": 8.033279846,
+     "alavancagem": 0.1143485907,
+     "cook": 0.004454729537
+    },
+    {
+     "nome": "Juiz de Fora",
+     "x": 13.04032869,
+     "y": 7.165493475,
+     "ajustado": 7.954379617,
+     "previsto_sem_o_caso": 8.041817158,
+     "alavancagem": 0.09977767748,
+     "cook": 0.296678161
+    },
+    {
+     "nome": "Montes Claros",
+     "x": 12.73268697,
+     "y": 7.866338923,
+     "ajustado": 7.721207197,
+     "previsto_sem_o_caso": 7.7105329,
+     "alavancagem": 0.06851016821,
+     "cook": 0.006439417893
+    },
+    {
+     "nome": "Betim",
+     "x": 12.71955474,
+     "y": 8.146998697,
+     "ajustado": 7.711253819,
+     "previsto_sem_o_caso": 7.679772867,
+     "alavancagem": 0.06737844883,
+     "cook": 0.05695053219
+    },
+    {
+     "nome": "Uberaba",
+     "x": 12.54568637,
+     "y": 7.321188557,
+     "ajustado": 7.579472901,
+     "previsto_sem_o_caso": 7.594205277,
+     "alavancagem": 0.05396143932,
+     "cook": 0.01557345972
+    },
+    {
+     "nome": "Governador Valadares",
+     "x": 12.27649849,
+     "y": 7.123672785,
+     "ajustado": 7.375445989,
+     "previsto_sem_o_caso": 7.385646178,
+     "alavancagem": 0.03893597292,
+     "cook": 0.01034638158
+    },
+    {
+     "nome": "Divinópolis",
+     "x": 12.18327474,
+     "y": 7.661527081,
+     "ajustado": 7.304788446,
+     "previsto_sem_o_caso": 7.291711596,
+     "alavancagem": 0.0353604706,
+     "cook": 0.01872454659
+    },
+    {
+     "nome": "Ipatinga",
+     "x": 12.15535813,
+     "y": 6.761572769,
+     "ajustado": 7.283629474,
+     "previsto_sem_o_caso": 7.302257535,
+     "alavancagem": 0.03445272005,
+     "cook": 0.03899732978
+    },
+    {
+     "nome": "Poços de Caldas",
+     "x": 11.84093341,
+     "y": 7.305860033,
+     "ajustado": 7.045315977,
+     "previsto_sem_o_caso": 7.037419621,
+     "alavancagem": 0.02941567768,
+     "cook": 0.008207251472
+    },
+    {
+     "nome": "Patos de Minas",
+     "x": 11.80664676,
+     "y": 7.403061091,
+     "ajustado": 7.01932893,
+     "previsto_sem_o_caso": 7.007688143,
+     "alavancagem": 0.02944254919,
+     "cook": 0.01782019292
+    },
+    {
+     "nome": "Pouso Alegre",
+     "x": 11.75051615,
+     "y": 7.420578905,
+     "ajustado": 6.976785576,
+     "previsto_sem_o_caso": 6.963186804,
+     "alavancagem": 0.02973110156,
+     "cook": 0.02408304573
+    },
+    {
+     "nome": "Varginha",
+     "x": 11.64035075,
+     "y": 6.481577129,
+     "ajustado": 6.893287366,
+     "previsto_sem_o_caso": 6.906537737,
+     "alavancagem": 0.03118023409,
+     "cook": 0.02180217444
+    },
+    {
+     "nome": "Teófilo Otoni",
+     "x": 11.6404828,
+     "y": 7.07834158,
+     "ajustado": 6.893387448,
+     "previsto_sem_o_caso": 6.887435414,
+     "alavancagem": 0.03117779701,
+     "cook": 0.004399551692
+    },
+    {
+     "nome": "Conselheiro Lafaiete",
+     "x": 11.60740803,
+     "y": 7.032624261,
+     "ajustado": 6.868318923,
+     "previsto_sem_o_caso": 6.862915263,
+     "alavancagem": 0.03184074243,
+     "cook": 0.003550716636
+    },
+    {
+     "nome": "Barbacena",
+     "x": 11.57741086,
+     "y": 5.973809612,
+     "ajustado": 6.845583019,
+     "previsto_sem_o_caso": 6.874898291,
+     "alavancagem": 0.03253317109,
+     "cook": 0.1022785479
+    },
+    {
+     "nome": "Araguari",
+     "x": 11.49504659,
+     "y": 7.145196135,
+     "ajustado": 6.783156255,
+     "previsto_sem_o_caso": 6.770071785,
+     "alavancagem": 0.03488035296,
+     "cook": 0.01900441357
+    },
+    {
+     "nome": "Araxá",
+     "x": 11.42859776,
+     "y": 6.893656355,
+     "ajustado": 6.732792362,
+     "previsto_sem_o_caso": 6.726568249,
+     "alavancagem": 0.03725048528,
+     "cook": 0.004026670516
+    },
+    {
+     "nome": "Passos",
+     "x": 11.44044079,
+     "y": 7.168579897,
+     "ajustado": 6.741768611,
+     "previsto_sem_o_caso": 6.725463295,
+     "alavancagem": 0.03679689874,
+     "cook": 0.02797501655
+    },
+    {
+     "nome": "Nova Serrana",
+     "x": 11.32537828,
+     "y": 6.946013991,
+     "ajustado": 6.654558709,
+     "previsto_sem_o_caso": 6.641852011,
+     "alavancagem": 0.04177608748,
+     "cook": 0.01496444817
+    },
+    {
+     "nome": "Lavras",
+     "x": 11.38712412,
+     "y": 6.672032945,
+     "ajustado": 6.701358041,
+     "previsto_sem_o_caso": 6.702546402,
+     "alavancagem": 0.03894547426,
+     "cook": 0.0001403986392
+    },
+    {
+     "nome": "Coronel Fabriciano",
+     "x": 11.36891652,
+     "y": 6.634633358,
+     "ajustado": 6.687557863,
+     "previsto_sem_o_caso": 6.689748236,
+     "alavancagem": 0.03974196526,
+     "cook": 0.0004674230626
+    },
+    {
+     "nome": "Muriaé",
+     "x": 11.37617748,
+     "y": 6.561030666,
+     "ajustado": 6.693061198,
+     "previsto_sem_o_caso": 6.6984795,
+     "alavancagem": 0.0394205047,
+     "cook": 0.00288354937
+    },
+    {
+     "nome": "Ubá",
+     "x": 11.36196303,
+     "y": 6.850126166,
+     "ajustado": 6.682287572,
+     "previsto_sem_o_caso": 6.675284358,
+     "alavancagem": 0.0400545761,
+     "cook": 0.004740954738
+    },
+    {
+     "nome": "Ituiutaba",
+     "x": 11.35226363,
+     "y": 6.552507887,
+     "ajustado": 6.67493606,
+     "previsto_sem_o_caso": 6.68010348,
+     "alavancagem": 0.04049841945,
+     "cook": 0.002552892403
+    },
+    {
+     "nome": "Itaúna",
+     "x": 11.32214019,
+     "y": 6.597145702,
+     "ajustado": 6.65210445,
+     "previsto_sem_o_caso": 6.654510003,
+     "alavancagem": 0.04193467084,
+     "cook": 0.0005342933105
+    },
+    {
+     "nome": "Paracatu",
+     "x": 11.23919889,
+     "y": 7.051855623,
+     "ajustado": 6.589240338,
+     "previsto_sem_o_caso": 6.566760492,
+     "alavancagem": 0.04634110902,
+     "cook": 0.04222244166
+    },
+    {
+     "nome": "Itajubá",
+     "x": 11.26162675,
+     "y": 6.716594774,
+     "ajustado": 6.606239196,
+     "previsto_sem_o_caso": 6.601029008,
+     "alavancagem": 0.04508418024,
+     "cook": 0.002331340282
+    },
+    {
+     "nome": "São João del Rei",
+     "x": 11.25831705,
+     "y": 6.333279628,
+     "ajustado": 6.603730655,
+     "previsto_sem_o_caso": 6.616553505,
+     "alavancagem": 0.04526661757,
+     "cook": 0.01406417257
+    },
+    {
+     "nome": "Patrocínio",
+     "x": 11.21091456,
+     "y": 6.09356977,
+     "ajustado": 6.56780265,
+     "previsto_sem_o_caso": 6.59171113,
+     "alavancagem": 0.04799537214,
+     "cook": 0.04611345439
+    },
+    {
+     "nome": "Caratinga",
+     "x": 11.18874537,
+     "y": 6.836259277,
+     "ajustado": 6.550999847,
+     "previsto_sem_o_caso": 6.536192804,
+     "alavancagem": 0.04934587773,
+     "cook": 0.01720318725
+    },
+    {
+     "nome": "Janaúba",
+     "x": 10.9537146,
+     "y": 6.22059017,
+     "ajustado": 6.372861801,
+     "previsto_sem_o_caso": 6.383722579,
+     "alavancagem": 0.0665764567,
+     "cook": 0.006860002388
+    },
+    {
+     "nome": "Januária",
+     "x": 10.84890981,
+     "y": 5.82008293,
+     "ajustado": 6.293426589,
+     "previsto_sem_o_caso": 6.332346411,
+     "alavancagem": 0.07597617832,
+     "cook": 0.07719467189
+    }
+   ]
+  },
+  "ambientes": {
+   "n": 36,
+   "a": -36.3890233,
+   "b": 7.693072579,
+   "erro_padrao_b": 1.9228415,
+   "erro_padrao_hc3_b": 2.23878987,
+   "ic95_b": [
+    3.785388498,
+    11.60075666
+   ],
+   "r2": 0.3200965602,
+   "r2_fora": 0.2271751162,
+   "erro_mediano_pct": 31.69804504,
+   "erro_mediano_pct_sobre_observado": 37.73084577,
+   "erro_residual": 7.389671485,
+   "breusch_pagan_p": 0.2312646138,
+   "shapiro_p": 0.1436262526,
+   "influentes_cook_maior_4_n": [
+    "Barbacena",
+    "Belo Horizonte Leste",
+    "Belo Horizonte Central"
+   ],
+   "b_sem_influentes": 9.302121825,
+   "r2_sem_influentes": 0.4132659135,
+   "casos": [
+    {
+     "nome": "Belo Horizonte Central",
+     "x": 8.379539026,
+     "y": 20.0,
+     "ajustado": 28.0753786,
+     "previsto_sem_o_caso": 29.45418576,
+     "alavancagem": 0.1458409211,
+     "cook": 0.1193568647
+    },
+    {
+     "nome": "Belo Horizonte Sul",
+     "x": 7.403061091,
+     "y": 14.0,
+     "ajustado": 20.56326298,
+     "previsto_sem_o_caso": 20.80688901,
+     "alavancagem": 0.03579109723,
+     "cook": 0.01518420614
+    },
+    {
+     "nome": "Belo Horizonte Leste",
+     "x": 8.212568398,
+     "y": 38.0,
+     "ajustado": 26.79086145,
+     "previsto_sem_o_caso": 25.29307612,
+     "alavancagem": 0.11787159,
+     "cook": 0.1742648268
+    },
+    {
+     "nome": "Uberlândia",
+     "x": 8.160803921,
+     "y": 26.0,
+     "ajustado": 26.39263357,
+     "previsto_sem_o_caso": 26.44114502,
+     "alavancagem": 0.1099671294,
+     "cook": 0.0001959500523
+    },
+    {
+     "nome": "Contagem",
+     "x": 8.133587418,
+     "y": 26.0,
+     "ajustado": 26.18325503,
+     "previsto_sem_o_caso": 26.20497333,
+     "alavancagem": 0.1059566993,
+     "cook": 4.076081547e-05
+    },
+    {
+     "nome": "Juiz de Fora",
+     "x": 7.165493475,
+     "y": 12.0,
+     "ajustado": 18.73563807,
+     "previsto_sem_o_caso": 18.93355711,
+     "alavancagem": 0.02854509425,
+     "cook": 0.0125650267
+    },
+    {
+     "nome": "Montes Claros",
+     "x": 7.866338923,
+     "y": 25.0,
+     "ajustado": 24.12729296,
+     "previsto_sem_o_caso": 24.05967907,
+     "alavancagem": 0.07190512767,
+     "cook": 0.000582145856
+    },
+    {
+     "nome": "Betim",
+     "x": 8.146998697,
+     "y": 27.0,
+     "ajustado": 26.28642898,
+     "previsto_sem_o_caso": 26.20010391,
+     "alavancagem": 0.1079203542,
+     "cook": 0.0006322520582
+    },
+    {
+     "nome": "Uberaba",
+     "x": 7.321188557,
+     "y": 22.0,
+     "ajustado": 19.93341163,
+     "previsto_sem_o_caso": 19.86414402,
+     "alavancagem": 0.03243084163,
+     "cook": 0.001354633742
+    },
+    {
+     "nome": "Governador Valadares",
+     "x": 7.123672785,
+     "y": 23.0,
+     "ajustado": 18.41390846,
+     "previsto_sem_o_caso": 18.28150447,
+     "alavancagem": 0.02806063828,
+     "cook": 0.005720373452
+    },
+    {
+     "nome": "Divinópolis",
+     "x": 7.661527081,
+     "y": 22.0,
+     "ajustado": 22.5516606,
+     "previsto_sem_o_caso": 22.58213855,
+     "alavancagem": 0.05235514683,
+     "cook": 0.0001624545364
+    },
+    {
+     "nome": "Ipatinga",
+     "x": 6.761572769,
+     "y": 12.0,
+     "ajustado": 15.62824676,
+     "previsto_sem_o_caso": 15.7550507,
+     "alavancagem": 0.03376890422,
+     "cook": 0.004359817601
+    },
+    {
+     "nome": "Poços de Caldas",
+     "x": 7.305860033,
+     "y": 36.0,
+     "ajustado": 19.81548818,
+     "previsto_sem_o_caso": 19.28214513,
+     "alavancagem": 0.03190260098,
+     "cook": 0.08164074031
+    },
+    {
+     "nome": "Patos de Minas",
+     "x": 7.403061091,
+     "y": 16.0,
+     "ajustado": 20.56326298,
+     "previsto_sem_o_caso": 20.7326497,
+     "alavancagem": 0.03579109723,
+     "cook": 0.007340125314
+    },
+    {
+     "nome": "Pouso Alegre",
+     "x": 7.420578905,
+     "y": 21.0,
+     "ajustado": 20.6980288,
+     "previsto_sem_o_caso": 20.68654768,
+     "alavancagem": 0.0366279582,
+     "cook": 3.295151865e-05
+    },
+    {
+     "nome": "Varginha",
+     "x": 6.481577129,
+     "y": 14.0,
+     "ajustado": 13.47421998,
+     "previsto_sem_o_caso": 13.44634012,
+     "alavancagem": 0.05035557143,
+     "cook": 0.0001413361889
+    },
+    {
+     "nome": "Teófilo Otoni",
+     "x": 7.07834158,
+     "y": 21.0,
+     "ajustado": 18.06517221,
+     "previsto_sem_o_caso": 17.98124165,
+     "alavancagem": 0.02780300808,
+     "cook": 0.002319894453
+    },
+    {
+     "nome": "Conselheiro Lafaiete",
+     "x": 7.032624261,
+     "y": 20.0,
+     "ajustado": 17.71346556,
+     "previsto_sem_o_caso": 17.64802173,
+     "alavancagem": 0.02782501553,
+     "cook": 0.001409359434
+    },
+    {
+     "nome": "Barbacena",
+     "x": 5.973809612,
+     "y": 28.0,
+     "ajustado": 9.567927616,
+     "previsto_sem_o_caso": 7.347395659,
+     "alavancagem": 0.1075182539,
+     "cook": 0.4199055292
+    },
+    {
+     "nome": "Araguari",
+     "x": 7.145196135,
+     "y": 19.0,
+     "ajustado": 18.57948916,
+     "previsto_sem_o_caso": 18.56725084,
+     "alavancagem": 0.02828038824,
+     "cook": 4.849283458e-05
+    },
+    {
+     "nome": "Araxá",
+     "x": 6.893656355,
+     "y": 15.0,
+     "ajustado": 16.64437537,
+     "previsto_sem_o_caso": 16.69458533,
+     "alavancagem": 0.02962964636,
+     "cook": 0.0007790639262
+    },
+    {
+     "nome": "Passos",
+     "x": 7.168579897,
+     "y": 21.0,
+     "ajustado": 18.75938214,
+     "previsto_sem_o_caso": 18.69343696,
+     "alavancagem": 0.02859023216,
+     "cook": 0.001392733681
+    },
+    {
+     "nome": "Nova Serrana",
+     "x": 6.946013991,
+     "y": 11.0,
+     "ajustado": 17.04716647,
+     "previsto_sem_o_caso": 17.22548104,
+     "alavancagem": 0.02864269874,
+     "cook": 0.01016434754
+    },
+    {
+     "nome": "Lavras",
+     "x": 6.672032945,
+     "y": 25.0,
+     "ajustado": 14.9394104,
+     "previsto_sem_o_caso": 14.54289242,
+     "alavancagem": 0.03791851403,
+     "cook": 0.03796594397
+    },
+    {
+     "nome": "Coronel Fabriciano",
+     "x": 6.634633358,
+     "y": 23.0,
+     "ajustado": 14.65169266,
+     "previsto_sem_o_caso": 14.30408936,
+     "alavancagem": 0.03997319065,
+     "cook": 0.02767697949
+    },
+    {
+     "nome": "Muriaé",
+     "x": 6.561030666,
+     "y": 22.0,
+     "ajustado": 14.0854618,
+     "previsto_sem_o_caso": 13.71625543,
+     "alavancagem": 0.04456998562,
+     "cook": 0.02800371394
+    },
+    {
+     "nome": "Ubá",
+     "x": 6.850126166,
+     "y": 27.0,
+     "ajustado": 16.30949447,
+     "previsto_sem_o_caso": 15.97052782,
+     "alavancagem": 0.03073280763,
+     "cook": 0.03423193407
+    },
+    {
+     "nome": "Ituiutaba",
+     "x": 6.552507887,
+     "y": 10.0,
+     "ajustado": 14.01989545,
+     "previsto_sem_o_caso": 14.20997436,
+     "alavancagem": 0.04514965968,
+     "cook": 0.007327116942
+    },
+    {
+     "nome": "Itaúna",
+     "x": 6.597145702,
+     "y": 10.0,
+     "ajustado": 14.3632974,
+     "previsto_sem_o_caso": 14.55564961,
+     "alavancagem": 0.04222278405,
+     "cook": 0.008023562381
+    },
+    {
+     "nome": "Paracatu",
+     "x": 7.051855623,
+     "y": 4.0,
+     "ajustado": 17.86141382,
+     "previsto_sem_o_caso": 18.25750544,
+     "alavancagem": 0.02778127036,
+     "cook": 0.05170814205
+    },
+    {
+     "nome": "Itajubá",
+     "x": 6.716594774,
+     "y": 7.0,
+     "ajustado": 15.28222777,
+     "previsto_sem_o_caso": 15.58900688,
+     "alavancagem": 0.03571764626,
+     "cook": 0.02412617503
+    },
+    {
+     "nome": "São João del Rei",
+     "x": 6.333279628,
+     "y": 6.0,
+     "ajustado": 12.33335654,
+     "previsto_sem_o_caso": 12.76236791,
+     "alavancagem": 0.06344099784,
+     "cook": 0.02656362471
+    },
+    {
+     "nome": "Patrocínio",
+     "x": 6.09356977,
+     "y": 6.0,
+     "ajustado": 10.4892512,
+     "previsto_sem_o_caso": 10.93807185,
+     "alavancagem": 0.09088985658,
+     "cook": 0.02029317346
+    },
+    {
+     "nome": "Caratinga",
+     "x": 6.836259277,
+     "y": 7.0,
+     "ajustado": 16.20281549,
+     "previsto_sem_o_caso": 16.4985835,
+     "alavancagem": 0.03113811812,
+     "cook": 0.02572348419
+    },
+    {
+     "nome": "Janaúba",
+     "x": 6.22059017,
+     "y": 4.0,
+     "ajustado": 11.46642836,
+     "previsto_sem_o_caso": 12.07509479,
+     "alavancagem": 0.07537576308,
+     "cook": 0.04500354456
+    },
+    {
+     "nome": "Januária",
+     "x": 5.82008293,
+     "y": 5.0,
+     "ajustado": 8.385297098,
+     "previsto_sem_o_caso": 8.898806532,
+     "alavancagem": 0.1317093911,
+     "cook": 0.01833157807
+    }
+   ]
+  },
+  "area": {
+   "n": 36,
+   "a": -1903.258588,
+   "b": 424.0519323,
+   "erro_padrao_b": 113.9873893,
+   "erro_padrao_hc3_b": 135.692499,
+   "ic95_b": [
+    192.4016862,
+    655.7021784
+   ],
+   "r2": 0.2892921619,
+   "r2_fora": 0.189666104,
+   "erro_mediano_pct": 29.5251693,
+   "erro_mediano_pct_sobre_observado": 36.30902434,
+   "erro_residual": 438.0648954,
+   "breusch_pagan_p": 0.265299635,
+   "shapiro_p": 0.3295146115,
+   "influentes_cook_maior_4_n": [
+    "Barbacena",
+    "Belo Horizonte Central",
+    "Belo Horizonte Leste"
+   ],
+   "b_sem_influentes": 528.9921072,
+   "r2_sem_influentes": 0.3923972734,
+   "casos": [
+    {
+     "nome": "Belo Horizonte Central",
+     "x": 8.379539026,
+     "y": 1077.818978,
+     "ajustado": 1650.101128,
+     "previsto_sem_o_caso": 1747.813788,
+     "alavancagem": 0.1458409211,
+     "cook": 0.1705749985
+    },
+    {
+     "nome": "Belo Horizonte Sul",
+     "x": 7.403061091,
+     "y": 882.6393565,
+     "ajustado": 1236.023772,
+     "previsto_sem_o_caso": 1249.141278,
+     "alavancagem": 0.03579109723,
+     "cook": 0.01252623703
+    },
+    {
+     "nome": "Belo Horizonte Leste",
+     "x": 8.212568398,
+     "y": 2225.997597,
+     "ajustado": 1579.29691,
+     "previsto_sem_o_caso": 1492.883597,
+     "alavancagem": 0.11787159,
+     "cook": 0.1650613025
+    },
+    {
+     "nome": "Uberlândia",
+     "x": 8.160803921,
+     "y": 1569.29915,
+     "ajustado": 1557.346084,
+     "previsto_sem_o_caso": 1555.869234,
+     "alavancagem": 0.1099671294,
+     "cook": 5.167762192e-05
+    },
+    {
+     "nome": "Contagem",
+     "x": 8.133587418,
+     "y": 1680.655744,
+     "ajustado": 1545.804873,
+     "previsto_sem_o_caso": 1529.823149,
+     "alavancagem": 0.1059566993,
+     "cook": 0.00628075604
+    },
+    {
+     "nome": "Juiz de Fora",
+     "x": 7.165493475,
+     "y": 907.1585902,
+     "ajustado": 1135.282766,
+     "previsto_sem_o_caso": 1141.985934,
+     "alavancagem": 0.02854509425,
+     "cook": 0.004101303558
+    },
+    {
+     "nome": "Montes Claros",
+     "x": 7.866338923,
+     "y": 1405.070487,
+     "ajustado": 1432.477632,
+     "previsto_sem_o_caso": 1434.60103,
+     "alavancagem": 0.07190512767,
+     "cook": 0.0001633788425
+    },
+    {
+     "nome": "Betim",
+     "x": 8.146998697,
+     "y": 1485.357659,
+     "ajustado": 1551.491952,
+     "previsto_sem_o_caso": 1559.492624,
+     "alavancagem": 0.1079203542,
+     "cook": 0.001545406126
+    },
+    {
+     "nome": "Uberaba",
+     "x": 7.321188557,
+     "y": 1340.157762,
+     "ajustado": 1201.305566,
+     "previsto_sem_o_caso": 1196.651538,
+     "alavancagem": 0.03243084163,
+     "cook": 0.001740174467
+    },
+    {
+     "nome": "Governador Valadares",
+     "x": 7.123672785,
+     "y": 1390.14472,
+     "ajustado": 1117.548621,
+     "previsto_sem_o_caso": 1109.678562,
+     "alavancagem": 0.02806063828,
+     "cook": 0.005751108711
+    },
+    {
+     "nome": "Divinópolis",
+     "x": 7.661527081,
+     "y": 1250.912171,
+     "ajustado": 1345.626775,
+     "previsto_sem_o_caso": 1350.859534,
+     "alavancagem": 0.05235514683,
+     "cook": 0.001362684018
+    },
+    {
+     "nome": "Ipatinga",
+     "x": 6.761572769,
+     "y": 696.4748135,
+     "ajustado": 963.9994098,
+     "previsto_sem_o_caso": 973.3491529,
+     "alavancagem": 0.03376890422,
+     "cook": 0.006744899501
+    },
+    {
+     "nome": "Poços de Caldas",
+     "x": 7.305860033,
+     "y": 2143.132449,
+     "ajustado": 1194.805476,
+     "previsto_sem_o_caso": 1163.554388,
+     "alavancagem": 0.03190260098,
+     "cook": 0.0797622309
+    },
+    {
+     "nome": "Patos de Minas",
+     "x": 7.403061091,
+     "y": 872.8288647,
+     "ajustado": 1236.023772,
+     "previsto_sem_o_caso": 1249.50544,
+     "alavancagem": 0.03579109723,
+     "cook": 0.01323138602
+    },
+    {
+     "nome": "Pouso Alegre",
+     "x": 7.420578905,
+     "y": 1385.032524,
+     "ajustado": 1243.452235,
+     "previsto_sem_o_caso": 1238.069272,
+     "alavancagem": 0.0366279582,
+     "cook": 0.002061215113
+    },
+    {
+     "nome": "Varginha",
+     "x": 6.481577129,
+     "y": 892.4736558,
+     "ajustado": 845.2667178,
+     "previsto_sem_o_caso": 842.7635364,
+     "alavancagem": 0.05035557143,
+     "cook": 0.0003242128639
+    },
+    {
+     "nome": "Teófilo Otoni",
+     "x": 7.07834158,
+     "y": 1301.663632,
+     "ajustado": 1098.325836,
+     "previsto_sem_o_caso": 1092.510757,
+     "alavancagem": 0.02780300808,
+     "cook": 0.003168929392
+    },
+    {
+     "nome": "Conselheiro Lafaiete",
+     "x": 7.032624261,
+     "y": 1191.07262,
+     "ajustado": 1078.939319,
+     "previsto_sem_o_caso": 1075.729906,
+     "alavancagem": 0.02782501553,
+     "cook": 0.000964514696
+    },
+    {
+     "nome": "Barbacena",
+     "x": 5.973809612,
+     "y": 1675.804714,
+     "ajustado": 629.9469209,
+     "previsto_sem_o_caso": 503.9512865,
+     "alavancagem": 0.1075182539,
+     "cook": 0.3846997396
+    },
+    {
+     "nome": "Araguari",
+     "x": 7.145196135,
+     "y": 1219.579142,
+     "ajustado": 1126.67564,
+     "previsto_sem_o_caso": 1123.971828,
+     "alavancagem": 0.02828038824,
+     "cook": 0.0006735358313
+    },
+    {
+     "nome": "Araxá",
+     "x": 6.893656355,
+     "y": 973.6047195,
+     "ajustado": 1020.00971,
+     "previsto_sem_o_caso": 1021.426657,
+     "alavancagem": 0.02962964636,
+     "cook": 0.0001765525108
+    },
+    {
+     "nome": "Passos",
+     "x": 7.168579897,
+     "y": 1285.582171,
+     "ajustado": 1136.591569,
+     "previsto_sem_o_caso": 1132.206524,
+     "alavancagem": 0.02859023216,
+     "cook": 0.001752361077
+    },
+    {
+     "nome": "Nova Serrana",
+     "x": 6.946013991,
+     "y": 738.8580625,
+     "ajustado": 1042.212067,
+     "previsto_sem_o_caso": 1051.157155,
+     "alavancagem": 0.02864269874,
+     "cook": 0.007278610518
+    },
+    {
+     "nome": "Lavras",
+     "x": 6.672032945,
+     "y": 1510.286478,
+     "ajustado": 926.0298747,
+     "previsto_sem_o_caso": 903.0025714,
+     "alavancagem": 0.03791851403,
+     "cook": 0.03643577025
+    },
+    {
+     "nome": "Coronel Fabriciano",
+     "x": 6.634633358,
+     "y": 1481.239275,
+     "ajustado": 910.1705073,
+     "previsto_sem_o_caso": 886.3925872,
+     "alavancagem": 0.03997319065,
+     "cook": 0.03685292902
+    },
+    {
+     "nome": "Muriaé",
+     "x": 6.561030666,
+     "y": 1415.367526,
+     "ajustado": 878.9591436,
+     "previsto_sem_o_caso": 853.9361555,
+     "alavancagem": 0.04456998562,
+     "cook": 0.03660403357
+    },
+    {
+     "nome": "Ubá",
+     "x": 6.850126166,
+     "y": 1471.538576,
+     "ajustado": 1001.550649,
+     "previsto_sem_o_caso": 986.6486193,
+     "alavancagem": 0.03073280763,
+     "cook": 0.01882702568
+    },
+    {
+     "nome": "Ituiutaba",
+     "x": 6.552507887,
+     "y": 669.9982244,
+     "ajustado": 875.3450427,
+     "previsto_sem_o_caso": 885.0547727,
+     "alavancagem": 0.04514965968,
+     "cook": 0.005440676747
+    },
+    {
+     "nome": "Itaúna",
+     "x": 6.597145702,
+     "y": 586.075712,
+     "ajustado": 894.2737944,
+     "previsto_sem_o_caso": 907.8604415,
+     "alavancagem": 0.04222278405,
+     "cook": 0.01139123541
+    },
+    {
+     "nome": "Paracatu",
+     "x": 7.051855623,
+     "y": 265.4461473,
+     "ajustado": 1087.094415,
+     "previsto_sem_o_caso": 1110.573116,
+     "alavancagem": 0.02778127036,
+     "cook": 0.05169983084
+    },
+    {
+     "nome": "Itajubá",
+     "x": 6.716594774,
+     "y": 415.803792,
+     "ajustado": 944.926404,
+     "previsto_sem_o_caso": 964.5254501,
+     "alavancagem": 0.03571764626,
+     "cook": 0.02802077458
+    },
+    {
+     "nome": "São João del Rei",
+     "x": 6.333279628,
+     "y": 418.9671938,
+     "ajustado": 782.3808759,
+     "previsto_sem_o_caso": 806.9979332,
+     "alavancagem": 0.06344099784,
+     "cook": 0.02488830774
+    },
+    {
+     "nome": "Patrocínio",
+     "x": 6.09356977,
+     "y": 360.022337,
+     "ajustado": 680.7314474,
+     "previsto_sem_o_caso": 712.7948945,
+     "alavancagem": 0.09088985658,
+     "cook": 0.02947121939
+    },
+    {
+     "nome": "Caratinga",
+     "x": 6.836259277,
+     "y": 437.7448881,
+     "ajustado": 995.670368,
+     "previsto_sem_o_caso": 1013.601458,
+     "alavancagem": 0.03113811812,
+     "cook": 0.02690383023
+    },
+    {
+     "nome": "Janaúba",
+     "x": 6.22059017,
+     "y": 265.7507157,
+     "ajustado": 734.5946935,
+     "previsto_sem_o_caso": 772.815055,
+     "alavancagem": 0.07537576308,
+     "cook": 0.05049530028
+    },
+    {
+     "nome": "Januária",
+     "x": 5.82008293,
+     "y": 355.4803437,
+     "ajustado": 564.7588245,
+     "previsto_sem_o_caso": 596.5038889,
+     "alavancagem": 0.1317093911,
+     "cook": 0.01993557574
+    }
+   ]
+  }
+ },
+ "intervalos": [
+  {
+   "municipio": "Sete Lagoas",
+   "nivel": 0.7,
+   "estimativa": 1463,
+   "confianca": [
+    1364,
+    1570
+   ],
+   "predicao": [
+    996,
+    2151
+   ]
+  },
+  {
+   "municipio": "Sete Lagoas",
+   "nivel": 0.95,
+   "estimativa": 1463,
+   "confianca": [
+    1277,
+    1677
+   ],
+   "predicao": [
+    695,
+    3081
+   ]
+  },
+  {
+   "municipio": "Ribeirão das Neves",
+   "nivel": 0.7,
+   "estimativa": 1884,
+   "confianca": [
+    1731,
+    2052
+   ],
+   "predicao": [
+    1278,
+    2778
+   ]
+  },
+  {
+   "municipio": "Ribeirão das Neves",
+   "nivel": 0.95,
+   "estimativa": 1884,
+   "confianca": [
+    1598,
+    2222
+   ],
+   "predicao": [
+    890,
+    3991
+   ]
+  }
+ ],
+ "cobertura_rede_publicada": {
+  "matriculas": 0.6923076923,
+  "ambientes": 0.7777777778,
+  "area": 0.75
+ }
+}

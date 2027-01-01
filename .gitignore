@@ -1,0 +1,37 @@
+# Material de apoio e ferramentas locais
+naofazempartedoapp/
+naofazpartedoappprisma/
+_apoio/
+.wrangler/
+.vscode/
+.idea/
+
+# Credenciais e configurações locais
+.env
+.env.*
+secrets.toml
+*.pem
+*.key
+
+# Dados, planilhas e relatórios exportados
+PRISMA_*.pptx
+PRISMA_*.html
+*.parquet
+mapa_fontes.json
+mapa_fontes_NAO_PUBLICAR.json
+*.xlsx
+*.xls
+*.csv
+
+# Dependências, logs e temporários
+node_modules/
+__pycache__/
+*.log
+*.tmp
+*.bak
+~$*
+
+# Sistema operacional
+.DS_Store
+Thumbs.db
+desktop.ini

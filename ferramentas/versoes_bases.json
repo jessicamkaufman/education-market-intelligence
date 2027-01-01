@@ -1,0 +1,212 @@
+{
+ "descricao": "Bases públicas lidas para gerar js/dados-mg.js. São extratos já tratados das bases oficiais; o SHA-256 identifica o arquivo exato que foi lido.",
+ "bases": [
+  {
+   "base": "populacao_estimada",
+   "instituicao": "IBGE",
+   "dado": "População residente estimada",
+   "periodo": "2024–2026",
+   "origemOficial": "https://sidra.ibge.gov.br/tabela/6579",
+   "usadaEm": "Contexto, Viabilidade e Similaridade",
+   "dataDaCarga": "2026-09-26",
+   "evidenciaDaData": "data e hora gravadas pelo processo de carga",
+   "linhas": 2559,
+   "sha256": "6017eac57b2eec79119a4d3bf2751b74c042e0d6037d028c5e2bd576ab612d02"
+  },
+  {
+   "base": "censo_sexo_idade",
+   "instituicao": "IBGE",
+   "dado": "Censo Demográfico: população por sexo e idade",
+   "periodo": "2022",
+   "origemOficial": "https://sidra.ibge.gov.br/",
+   "usadaEm": "Contexto e denominadores de 14 anos ou mais e de 14 a 24 anos",
+   "dataDaCarga": "2026-09-24",
+   "evidenciaDaData": "data e hora gravadas pelo processo de carga",
+   "linhas": 172306,
+   "sha256": "38eddbeab7ffc9724eede8cd7e8d5a2760ddb31ac69696ffdf57dd87398b78eb"
+  },
+  {
+   "base": "censo_escolaridade",
+   "instituicao": "IBGE",
+   "dado": "Censo Demográfico: escolaridade",
+   "periodo": "2022",
+   "origemOficial": "https://sidra.ibge.gov.br/",
+   "usadaEm": "Contexto e escolaridade compatível com cursos técnicos",
+   "dataDaCarga": "2026-09-24",
+   "evidenciaDaData": "data e hora gravadas pelo processo de carga",
+   "linhas": 122832,
+   "sha256": "ff8698b679995190f71b0de3f8931f6b2c588569da4bcd2733f8c9794e3c7e4b"
+  },
+  {
+   "base": "censo_indicadores",
+   "instituicao": "IBGE",
+   "dado": "Censo Demográfico: indicadores demográficos",
+   "periodo": "2022",
+   "origemOficial": "https://sidra.ibge.gov.br/",
+   "usadaEm": "Contexto",
+   "dataDaCarga": "2026-09-24",
+   "evidenciaDaData": "data e hora gravadas pelo processo de carga",
+   "linhas": 12795,
+   "sha256": "ee7ff2c920542b90fca57d9b66376cd814e8e0dd7cfd53ec8664676a939a1c62"
+  },
+  {
+   "base": "regic",
+   "instituicao": "IBGE",
+   "dado": "REGIC",
+   "periodo": "2018",
+   "origemOficial": "https://www.ibge.gov.br/geociencias/cartas-e-mapas/redes-geograficas/15798-regioes-de-influencia-das-cidades.html",
+   "usadaEm": "Contexto, Viabilidade e Similaridade",
+   "dataDaCarga": "2026-09-24",
+   "evidenciaDaData": "data e hora gravadas pelo processo de carga",
+   "linhas": 853,
+   "sha256": "22dc16a0b240f4ef81e75af93ece0bbfe294bfd3fc544622ca35250340ed2145"
+  },
+  {
+   "base": "pib_municipios",
+   "instituicao": "IBGE",
+   "dado": "PIB dos Municípios",
+   "periodo": "2010–2023 (usado: 2023; composição por setor: 2021)",
+   "origemOficial": "https://www.ibge.gov.br/estatisticas/economicas/contas-nacionais/9088-produto-interno-bruto-dos-municipios.html",
+   "usadaEm": "Contexto",
+   "dataDaCarga": "2026-09-24",
+   "evidenciaDaData": "data e hora gravadas pelo processo de carga",
+   "linhas": 11942,
+   "sha256": "4ac41a19940fe6d678343b972f7a11746fad79cb49b640f465e8c5aa1fd74cb3"
+  },
+  {
+   "base": "receita_estabelecimentos",
+   "instituicao": "Receita Federal",
+   "dado": "Estabelecimentos ativos, com opção pelo MEI",
+   "periodo": "2026",
+   "origemOficial": "https://www.gov.br/receitafederal/pt-br/assuntos/orientacao-tributaria/cadastros/cnpj",
+   "usadaEm": "Atividade econômica e Oportunidades (MEI e demais estabelecimentos)",
+   "dataDaCarga": "2026-11-27",
+   "evidenciaDaData": "data e hora gravadas pelo processo de carga",
+   "linhas": 2974447,
+   "sha256": "8e7bc8a7f9df7009f8bdfcac783cdd50cc8fb78b8e73c511c931e8eb38f7776b",
+   "ultimoRegistroNosDados": "2026-11-15"
+  },
+  {
+   "base": "receita_municipio_cnae",
+   "instituicao": "Receita Federal",
+   "dado": "Estabelecimentos ativos por município e CNAE (agregado da base anterior)",
+   "periodo": "2026",
+   "origemOficial": "https://www.gov.br/receitafederal/pt-br/assuntos/orientacao-tributaria/cadastros/cnpj",
+   "usadaEm": "Atividade econômica, Viabilidade, Oportunidades e Similaridade",
+   "dataDaCarga": "2026-11-27",
+   "evidenciaDaData": "data e hora gravadas pelo processo de carga",
+   "linhas": 216032,
+   "sha256": "5141bbd56536afdf3558d84ef4c772e75b3b8f3100b2494e50119e1652e98ed9",
+   "ultimoRegistroNosDados": "2026-11-15"
+  },
+  {
+   "base": "rais_municipio_secao",
+   "instituicao": "Ministério do Trabalho e Emprego",
+   "dado": "RAIS: vínculos ativos por município e seção da CNAE",
+   "periodo": "2025",
+   "origemOficial": "https://www.gov.br/trabalho-e-emprego/pt-br",
+   "usadaEm": "Mercado de trabalho e diversificação econômica",
+   "dataDaCarga": "2026-09-27",
+   "evidenciaDaData": "data e hora gravadas pelo processo de carga",
+   "linhas": 12719,
+   "sha256": "2c816c22835a7ee318111f3912f2afb24cfe634179bc944749e99351ae04a0bb"
+  },
+  {
+   "base": "rais_vinculos",
+   "instituicao": "Ministério do Trabalho e Emprego",
+   "dado": "RAIS: vínculos por ocupação e remuneração",
+   "periodo": "2025",
+   "origemOficial": "https://www.gov.br/trabalho-e-emprego/pt-br",
+   "usadaEm": "Mercado de trabalho, Viabilidade, Oportunidades e Similaridade",
+   "dataDaCarga": null,
+   "evidenciaDaData": "não registrada pelo processo de carga",
+   "linhas": 3637660,
+   "sha256": "23d1d60fd00cc0c465cb8061d71c3e3dd8b1078a9082825bb2628818bd2a5c9f"
+  },
+  {
+   "base": "caged_mensal",
+   "instituicao": "Ministério do Trabalho e Emprego",
+   "dado": "Novo CAGED",
+   "periodo": "jan.–set./2026",
+   "origemOficial": "https://www.gov.br/trabalho-e-emprego/pt-br",
+   "usadaEm": "Mercado de trabalho, Viabilidade, Oportunidades e Similaridade",
+   "dataDaCarga": "2026-11-27",
+   "evidenciaDaData": "data e hora gravadas pelo processo de carga",
+   "linhas": 589717,
+   "sha256": "98371c586e9e198846cd4931f433e0aca8e159774da4369cc1afb36291d29da9",
+   "ultimoRegistroNosDados": "2026-09"
+  },
+  {
+   "base": "censo_escolar_tecnicos",
+   "instituicao": "INEP",
+   "dado": "Censo Escolar: cursos técnicos",
+   "periodo": "2025",
+   "origemOficial": "https://www.gov.br/inep/pt-br/acesso-a-informacao/dados-abertos/microdados/censo-escolar",
+   "usadaEm": "Concorrência técnica, Viabilidade, Oportunidades e Similaridade",
+   "dataDaCarga": "2026-09-11",
+   "evidenciaDaData": "data e hora gravadas pelo processo de carga",
+   "linhas": 77421,
+   "sha256": "a2a176ba0e392e48640aea06cb1afba729ca10031e7699b8caae28bab5c963a3"
+  },
+  {
+   "base": "cnap_autorizacoes",
+   "instituicao": "CNAP/Ministério do Trabalho e Emprego",
+   "dado": "Autorizações vigentes de aprendizagem",
+   "periodo": "2026",
+   "origemOficial": "https://www.gov.br/trabalho-e-emprego/pt-br/assuntos/aprendizagem-profissional",
+   "usadaEm": "Concorrência em aprendizagem, Viabilidade, Oportunidades e Similaridade",
+   "dataDaCarga": "2026-11-27",
+   "evidenciaDaData": "data e hora gravadas pelo processo de carga",
+   "linhas": 23082,
+   "sha256": "b1148005418b9e50d2f976ed493e66bdbddb5bccf3fb56ddda2ca31fc4158870",
+   "ultimoRegistroNosDados": "2026-11-04"
+  },
+  {
+   "base": "apl",
+   "instituicao": "SEDE-MG",
+   "dado": "APLs reconhecidos",
+   "periodo": "2025",
+   "origemOficial": "https://www.desenvolvimento.mg.gov.br/",
+   "usadaEm": "Contexto",
+   "dataDaCarga": null,
+   "evidenciaDaData": "não registrada pelo processo de carga",
+   "linhas": 501,
+   "sha256": "70dd0529ef53019a7277b533d14abdc4bbaaa471b8e10b4fe55e7ed1f17588a6"
+  },
+  {
+   "base": "turismo",
+   "instituicao": "Ministério do Turismo",
+   "dado": "Cadastur e SISMAPA por município",
+   "periodo": "Cadastur: 4º trimestre/2025; SISMAPA: consulta em out./2026",
+   "origemOficial": "https://dados.turismo.gov.br/",
+   "usadaEm": "Contexto",
+   "dataDaCarga": null,
+   "evidenciaDaData": "não registrada pelo processo de carga",
+   "linhas": 853,
+   "sha256": "a92342a2c4a23d889b44d4b1026a630f0eb5615ca70bc19acdf88e16669ca0a2"
+  },
+  {
+   "base": "igr",
+   "instituicao": "Secult/MG",
+   "dado": "IGRs e Municípios",
+   "periodo": "2025",
+   "origemOficial": "https://www.secult.mg.gov.br/",
+   "usadaEm": "Contexto",
+   "dataDaCarga": null,
+   "evidenciaDaData": "não registrada pelo processo de carga",
+   "linhas": null,
+   "sha256": "ce9c3d92483d2beadb577ad2842c8800bbb1e09d9a6b203df242ab0e23394a20"
+  }
+ ],
+ "geracao": {
+  "script": "ferramentas/gerar_dados_mg.py",
+  "associacoes": {
+   "arquivo": "ferramentas/associacoes_portfolio.json",
+   "sha256": "39dd182f4e51b5f651c517c444ec848aed75dd0f54929ba56f1f4ecf3af36fb9"
+  },
+  "resultado": {
+   "arquivo": "js/dados-mg.js",
+   "sha256": "17164a52ad95c7629d8656cae264d84bdd91ec952b314cb647c446a579d8496e"
+  }
+ }
+}

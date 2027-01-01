@@ -1,0 +1,258 @@
+{
+ "redes": 500,
+ "sementes": [
+  20261232,
+  20261731
+ ],
+ "coincidencia_com_a_publicada": {
+  "classe de viabilidade": 0.9392916667,
+  "primeiro segmento": 0.3780416667,
+  "os mesmos três segmentos": 0.1297916667,
+  "tipo de curso do primeiro segmento": 0.960625,
+  "primeiro curso do primeiro segmento": 0.1302083333,
+  "territorial: município mais parecido": 1.0,
+  "operação: unidade mais parecida": 0.065,
+  "operação: faixa": 0.6102916667,
+  "oferta: unidade mais parecida": 0.03645833333,
+  "oferta: faixa": 0.9915833333,
+  "físico: unidade mais parecida": 0.4522916667,
+  "físico: faixa": 0.6032083333,
+  "ter ou não estimativa física": 0.8889166667
+ },
+ "cobertura_media": {
+  "matriculas": 0.7206923077,
+  "ambientes": 0.777,
+  "area": 0.7764444444,
+  "horas_turma": 0.9227692308,
+  "carga_horaria": 0.9223846154,
+  "testes_de_horas": 13000
+ },
+ "distribuicoes": {
+  "elasticidade da população": {
+   "publicada": 0.7579349824,
+   "p5_p50_p95": [
+    0.6909120411,
+    0.8020967484,
+    0.9068900081
+   ]
+  },
+  "r2, matriculas": {
+   "publicada": 0.7425931396,
+   "p5_p50_p95": [
+    0.6702746574,
+    0.7770418512,
+    0.8557129646
+   ]
+  },
+  "r2_fora, matriculas": {
+   "publicada": 0.7127892137,
+   "p5_p50_p95": [
+    0.6233228451,
+    0.7501974079,
+    0.837483776
+   ]
+  },
+  "erro_mediano_pct, matriculas": {
+   "publicada": 24.28032466,
+   "p5_p50_p95": [
+    15.21842511,
+    22.20848175,
+    30.01181174
+   ]
+  },
+  "r2, ambientes": {
+   "publicada": 0.3200965602,
+   "p5_p50_p95": [
+    0.1210600967,
+    0.263210589,
+    0.4209352795
+   ]
+  },
+  "r2_fora, ambientes": {
+   "publicada": 0.2271751162,
+   "p5_p50_p95": [
+    0.01458905738,
+    0.1814241708,
+    0.3548672111
+   ]
+  },
+  "erro_mediano_pct, ambientes": {
+   "publicada": 31.69804504,
+   "p5_p50_p95": [
+    26.65556388,
+    32.9052148,
+    40.39828436
+   ]
+  },
+  "r2, area": {
+   "publicada": 0.2892921619,
+   "p5_p50_p95": [
+    0.1329386355,
+    0.2658047003,
+    0.4141415303
+   ]
+  },
+  "r2_fora, area": {
+   "publicada": 0.189666104,
+   "p5_p50_p95": [
+    0.02204130602,
+    0.1857951694,
+    0.3542394468
+   ]
+  },
+  "erro_mediano_pct, area": {
+   "publicada": 29.5251693,
+   "p5_p50_p95": [
+    26.02140629,
+    32.73269858,
+    39.34660085
+   ]
+  },
+  "matrículas da rede": {
+   "publicada": 51840,
+   "p5_p50_p95": [
+    47704.95,
+    53705.0,
+    57601.85
+   ]
+  },
+  "unidades no limite de horas": {
+   "publicada": 7,
+   "p5_p50_p95": [
+    4.0,
+    7.0,
+    10.0
+   ]
+  },
+  "municípios com estimativa física": {
+   "publicada": 28,
+   "p5_p50_p95": [
+    19.0,
+    28.0,
+    44.05
+   ]
+  },
+  "viabilidade média dos municípios": {
+   "publicada": 4.788773148,
+   "p5_p50_p95": [
+    4.701967593,
+    4.754050926,
+    4.82349537
+   ]
+  }
+ },
+ "primeiro_segmento": {
+  "publicada": {
+   "Comércio": 19,
+   "Gastronomia": 15,
+   "Produção de Alimentos": 5,
+   "Gestão": 4,
+   "Hospedagem": 2,
+   "Saúde": 2,
+   "Tecnologia da Informação": 1
+  },
+  "sorteadas_pct": {
+   "Gastronomia": 37.32916667,
+   "Comércio": 29.9625,
+   "Beleza": 7.008333333,
+   "Saúde": 7.0,
+   "Produção de Alimentos": 6.408333333,
+   "Gestão": 5.383333333,
+   "Moda": 2.375,
+   "Hospedagem": 2.091666667,
+   "Tecnologia da Informação": 1.558333333,
+   "Turismo": 0.6416666667,
+   "Design": 0.1541666667,
+   "(sem recomendação)": 0.0875
+  }
+ },
+ "sem_recomendacao": {
+  "casos": 21,
+  "redes": 21,
+  "municipios": [
+   "Carmópolis de Minas"
+  ]
+ },
+ "premissas": [
+  {
+   "premissa": "População: elasticidade 0,60 (publicada: 0,75)",
+   "matriculas_sobre_publicada": 1.307173736,
+   "com_estimativa_fisica": 28,
+   "classe de viabilidade": 1.0,
+   "primeiro segmento": 0.9583333333,
+   "os mesmos três segmentos": 0.75
+  },
+  {
+   "premissa": "População: elasticidade 0,90",
+   "matriculas_sobre_publicada": 0.7289232262,
+   "com_estimativa_fisica": 25,
+   "classe de viabilidade": 1.0,
+   "primeiro segmento": 0.8125,
+   "os mesmos três segmentos": 0.5833333333
+  },
+  {
+   "premissa": "Erro das matrículas: desvio 0,25 (publicado: 0,35)",
+   "matriculas_sobre_publicada": 1.033415955,
+   "com_estimativa_fisica": 26,
+   "classe de viabilidade": 1.0,
+   "primeiro segmento": 0.9791666667,
+   "os mesmos três segmentos": 0.7291666667
+  },
+  {
+   "premissa": "Erro das matrículas: desvio 0,50",
+   "matriculas_sobre_publicada": 0.9586009381,
+   "com_estimativa_fisica": 32,
+   "classe de viabilidade": 1.0,
+   "primeiro segmento": 0.9166666667,
+   "os mesmos três segmentos": 0.75
+  },
+  {
+   "premissa": "Volume anual 19% menor",
+   "matriculas_sobre_publicada": 0.7876984976,
+   "com_estimativa_fisica": 25,
+   "classe de viabilidade": 1.0,
+   "primeiro segmento": 0.8541666667,
+   "os mesmos três segmentos": 0.5416666667
+  },
+  {
+   "premissa": "Volume anual 60% maior",
+   "matriculas_sobre_publicada": 1.586204683,
+   "com_estimativa_fisica": 34,
+   "classe de viabilidade": 1.0,
+   "primeiro segmento": 0.8333333333,
+   "os mesmos três segmentos": 0.5
+  },
+  {
+   "premissa": "Residência mais concentrada na cidade da unidade",
+   "matriculas_sobre_publicada": 1.0,
+   "com_estimativa_fisica": 28,
+   "classe de viabilidade": 0.9166666667,
+   "primeiro segmento": 0.5208333333,
+   "os mesmos três segmentos": 0.2291666667
+  },
+  {
+   "premissa": "Residência menos concentrada",
+   "matriculas_sobre_publicada": 1.0,
+   "com_estimativa_fisica": 28,
+   "classe de viabilidade": 0.875,
+   "primeiro segmento": 0.625,
+   "os mesmos três segmentos": 0.25
+  },
+  {
+   "premissa": "Nenhum aluno com mais de um curso",
+   "matriculas_sobre_publicada": 1.0,
+   "com_estimativa_fisica": 28,
+   "classe de viabilidade": 0.9791666667,
+   "primeiro segmento": 0.7291666667,
+   "os mesmos três segmentos": 0.3541666667
+  },
+  {
+   "premissa": "Dobro da chance de mais de um curso",
+   "matriculas_sobre_publicada": 1.0,
+   "com_estimativa_fisica": 28,
+   "classe de viabilidade": 0.9583333333,
+   "primeiro segmento": 0.6666666667,
+   "os mesmos três segmentos": 0.3333333333
+  }
+ ]
+}

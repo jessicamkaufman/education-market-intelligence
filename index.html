@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>PRISMA Viability &amp; Opportunity Studies · InovaPro (instituição fictícia)</title>
+  <meta name="description" content="Amostra de portfólio: PRISMA Viability &amp; Opportunity Studies, inteligência de mercado para expansão educacional. InovaPro é uma instituição fictícia; os dados territoriais são públicos e os valores da instituição são simulados.">
+  <meta name="author" content="Jessica Marcela Kaufman">
+  <link rel="canonical" href="https://jessicamkaufman.github.io/education-market-intelligence/">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://jessicamkaufman.github.io/education-market-intelligence/">
+  <meta property="og:site_name" content="PRISMA">
+  <meta property="og:locale" content="pt_BR">
+  <meta property="og:title" content="PRISMA: inteligência de mercado para expansão educacional (demonstração)">
+  <meta property="og:description" content="Projeto de portfólio: bases públicas integradas em Python, viabilidade, regressões, análise de sensibilidade e relatório em PowerPoint. Empresa fictícia, dados internos sintéticos.">
+  <meta property="og:image" content="https://jessicamkaufman.github.io/education-market-intelligence/docs/capturas/00-capa-linkedin.png">
+  <meta property="og:image:type" content="image/png">
+  <meta property="og:image:width" content="2400">
+  <meta property="og:image:height" content="1256">
+  <meta property="og:image:alt" content="PRISMA: nota de viabilidade e matriz de oportunidades de um município de Minas Gerais">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="assets/logo-inovapro.png" type="image/png">
+  <link rel="stylesheet" href="css/tema.css">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <a class="skip" href="#conteudo">Ir para o conteúdo</a>
+
+  <!-- ============ CAPA / CONFIGURAÇÃO DO ESTUDO ============ -->
+  <main id="view-capa" class="view capa" data-view="capa">
+    <div class="capa__wrap" id="conteudo">
+      <header class="capa__hero">
+        <img class="capa__logo" src="assets/logo-inovapro.png" alt="InovaPro — Educação que transforma carreiras">
+        <div class="capa__intro">
+          <h1 tabindex="-1"><span class="h1__marca">PRISMA</span> <span class="h1__sub">Viability &amp; Opportunity Studies</span></h1>
+          <p class="lead">Plataforma de inteligência de mercado da InovaPro para apoiar decisões de expansão e de atuação da educação profissional. Permite configurar estudos de viabilidade e de oportunidades educacionais e territoriais, visualizar os resultados em dashboards e gerar um relatório em PowerPoint pronto para a tomada de decisão.</p>
+          <ol class="fluxo" aria-label="Como funciona">
+            <li><b>1</b><span>Configure o estudo</span></li>
+            <li><b>2</b><span>Visualize em dashboards</span></li>
+            <li><b>3</b><span>Gere o relatório em PPTX</span></li>
+          </ol>
+        </div>
+      </header>
+
+      <section class="config" aria-labelledby="cfg-titulo">
+        <h2 id="cfg-titulo" class="section-title">Configure o estudo</h2>
+
+        <p class="passo">Selecione o objeto de análise</p>
+        <div class="objs" id="objetos" role="list" aria-label="Objetos de análise"></div>
+      </section>
+
+      <footer class="capa__foot">
+        Amostra para portfólio · InovaPro é uma instituição fictícia · Dados públicos mantidos; demais valores simulados.
+      </footer>
+    </div>
+  </main>
+
+  <!-- ============ PÁGINA 2 — NOVA UNIDADE: ESTUDO DE VIABILIDADE ============ -->
+  <div id="view-estudo" class="view estudo" data-view="estudo" hidden>
+    <header class="topbar" id="est-topbar">
+      <div class="topbar__in">
+        <a class="back" href="#/">
+          <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M15 5l-7 7 7 7" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          Voltar à capa
+        </a>
+        <nav class="etapas" aria-label="Etapas do estudo">
+          <a href="#/" class="etapa"><b>1</b>Configuração</a>
+          <a href="#/nova-unidade" class="etapa etapa--on" aria-current="step"><b>2</b>Estudo e dashboards</a>
+          <a href="#/relatorio" class="etapa"><b>3</b>Relatório PPTX</a>
+        </nav>
+        <img class="topbar__logo" src="assets/logo-inovapro.png" alt="InovaPro">
+      </div>
+    </header>
+
+    <!-- primeira tela: município e botões dos dashboards -->
+    <main class="estudo__wrap" id="est-home">
+      <div class="estudo__head">
+        <p class="eyebrow">PRISMA · Nova Unidade › Estudo de viabilidade › Individual</p>
+        <h1 tabindex="-1">Estudo de viabilidade para nova unidade</h1>
+        <p class="lead">Escolha um município de Minas Gerais. O estudo compara o município com as sedes da rede InovaPro e apresenta a viabilidade de implantação, a oferta educacional recomendada, a infraestrutura necessária e a similaridade com as unidades existentes.</p>
+      </div>
+
+      <section class="panel filtro" aria-label="Município do estudo">
+        <div class="field">
+          <label for="busca-mun">Município de Minas Gerais</label>
+          <div class="combo" id="combo">
+            <input id="busca-mun" type="text" role="combobox" aria-expanded="false" aria-controls="lista-mun" aria-autocomplete="list" aria-haspopup="listbox" placeholder="Digite o nome ou abra a lista" autocomplete="off" spellcheck="false">
+            <button type="button" class="combo__seta" id="combo-seta" aria-label="Mostrar a lista de municípios" aria-expanded="false" aria-controls="lista-mun" tabindex="-1"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M6 9l6 6 6-6" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+            <ul class="combo__lista" id="lista-mun" role="listbox" aria-label="Municípios de Minas Gerais" hidden></ul>
+          </div>
+          <p class="hint" id="aviso-mun" aria-live="polite">48 municípios disponíveis na demonstração.</p>
+        </div>
+        <div class="mun-info" id="mun-info" aria-live="polite"></div>
+      </section>
+
+      <div class="botoes" id="botoes" aria-label="Dashboards do estudo"></div>
+      <p class="mais-acoes">
+        <a class="btn-sec" href="#/relatorio">Gerar relatório em PowerPoint <span aria-hidden="true">→</span></a>
+      </p>
+
+      <footer class="capa__foot">
+        Amostra para portfólio · InovaPro é uma instituição fictícia · Dados públicos mantidos; demais valores simulados.
+      </footer>
+    </main>
+
+    <!-- dashboard: ocupa uma tela inteira, sem rolagem -->
+    <section class="dash-screen" id="est-dash" hidden aria-label="Dashboard do estudo">
+      <header class="dash-bar">
+        <a class="back" href="#/nova-unidade">
+          <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M15 5l-7 7 7 7" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          Dashboards
+        </a>
+        <div class="dash-bar__t"><span class="dash-bar__k" id="dash-kicker"></span><h1 id="dash-titulo" tabindex="-1"></h1><p id="dash-pergunta"></p></div>
+        <div class="dash-bar__m" id="dash-mun"></div>
+        <nav class="dash-bar__n" aria-label="Navegar entre dashboards">
+          <a class="btn-sec btn-sec--s" id="dash-ant" href="#/nova-unidade" aria-label="Dashboard anterior">‹ Anterior</a>
+          <a class="btn-sec btn-sec--s" id="dash-prox" href="#/nova-unidade" aria-label="Próximo dashboard">Próximo ›</a>
+          <a class="btn btn--s" href="#/relatorio">Relatório PPTX</a>
+        </nav>
+        <img class="topbar__logo" src="assets/logo-inovapro.png" alt="InovaPro">
+      </header>
+      <div class="stage" id="dash-stage"><div class="cv" id="dash-cv"></div></div>
+      <footer class="dash-foot">Amostra para portfólio · InovaPro é uma instituição fictícia · Dados públicos mantidos; demais valores simulados.</footer>
+    </section>
+  </div>
+
+  <dialog id="dlg" class="dlg" aria-labelledby="dlg-titulo">
+    <div class="dlg__h"><h2 id="dlg-titulo"></h2><button type="button" class="dlg__x" data-fechar aria-label="Fechar">×</button></div>
+    <div class="dlg__c" id="dlg-corpo"></div>
+  </dialog>
+
+  <!-- ============ PÁGINA 3 — RELATÓRIO EM POWERPOINT ============ -->
+  <div id="view-relatorio" class="view estudo" data-view="relatorio" hidden>
+    <header class="topbar">
+      <div class="topbar__in">
+        <a class="back" href="#/nova-unidade">
+          <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M15 5l-7 7 7 7" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          Voltar ao estudo
+        </a>
+        <nav class="etapas" aria-label="Etapas do estudo">
+          <a href="#/" class="etapa"><b>1</b>Configuração</a>
+          <a href="#/nova-unidade" class="etapa"><b>2</b>Estudo e dashboards</a>
+          <a href="#/relatorio" class="etapa etapa--on" aria-current="step"><b>3</b>Relatório PPTX</a>
+        </nav>
+        <img class="topbar__logo" src="assets/logo-inovapro.png" alt="InovaPro">
+      </div>
+    </header>
+
+    <main class="estudo__wrap">
+      <div class="estudo__head">
+        <p class="eyebrow">PRISMA · Nova Unidade › Estudo de viabilidade › Relatório</p>
+        <h1 class="so-leitor" tabindex="-1">Relatório em PowerPoint</h1>
+      </div>
+
+      <div class="rel">
+        <section class="rel__previa" aria-label="Prévia dos slides">
+          <div id="rel-stage" class="rel__stage"></div>
+          <div class="rel__nav">
+            <button type="button" class="btn-sec" id="rel-ant" aria-label="Slide anterior">‹ Anterior</button>
+            <span id="rel-cont" aria-live="polite"></span>
+            <button type="button" class="btn-sec" id="rel-prox" aria-label="Próximo slide">Próximo ›</button>
+          </div>
+        </section>
+
+        <aside class="panel rel__acoes" aria-label="Gerar arquivos">
+          <button type="button" class="btn btn--full" id="btn-pptx">Baixar apresentação (.pptx)</button>
+          <button type="button" class="btn-sec btn--full" id="btn-dash">Baixar dashboards (.html)</button>
+          <div id="rel-arq" class="modelo" hidden>
+            <p class="hint">O modelo não pôde ser carregado automaticamente. Selecione o arquivo <code>templates/template.pptx</code>; ele é lido neste navegador.</p>
+            <label class="btn-sec btn--full btn-file">Selecionar modelo (.pptx)<input type="file" id="arq-modelo" accept=".pptx,application/vnd.openxmlformats-officedocument.presentationml.presentation"></label>
+          </div>
+          <p id="rel-status" class="rel-status" role="status" aria-live="polite"></p>
+        </aside>
+      </div>
+
+      <footer class="capa__foot">
+        Amostra para portfólio · InovaPro é uma instituição fictícia · Dados públicos mantidos; demais valores simulados.
+      </footer>
+    </main>
+  </div>
+
+  <script src="js/dados-mg.js"></script>
+  <script src="js/rede-inovapro.js"></script>
+  <script src="js/util.js"></script>
+  <script src="js/fontes.js"></script>
+  <script src="js/metodologia.js"></script>
+  <script src="vendor/pptxgen.bundle.js"></script>
+  <script src="js/analises.js"></script>
+  <script src="js/estudo.js"></script>
+  <script src="js/relatorio.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>

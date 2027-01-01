@@ -1,0 +1,15 @@
+# Arquivos do repositório que não fazem parte do site
+.git
+.gitignore
+.gitattributes
+.assetsignore
+.nojekyll
+.wrangler
+wrangler.jsonc
+serve.mjs
+README.md
+LEIAME.md
+ferramentas
+docs/relatorio-tecnico.md
+docs/validacao
+node_modules

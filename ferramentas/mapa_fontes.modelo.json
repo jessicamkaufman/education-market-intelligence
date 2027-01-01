@@ -1,0 +1,11 @@
+{
+ "arquivos": {
+  "rais_csv": "<caminho relativo à pasta de dados: RAIS, um vínculo por linha, com município, ocupação e remuneração (CSV)>",
+  "rais_cbo_cobertos": "<opcional; CSV com a coluna cbo: ocupações que a extração da RAIS cobre, para separar falta de dado de zero vínculos>",
+  "caged_mensal": "<parquet: movimentação mensal do CAGED por município e ocupação>",
+  "censo_cursos_tecnicos": "<parquet: suplemento de cursos técnicos do Censo Escolar (INEP)>",
+  "autorizacoes_aprendizagem": "<parquet: cursos de aprendizagem autorizados (CNAP/MTE)>",
+  "municipios_receita": "<parquet: correspondência entre o código de município da Receita Federal e o do IBGE>",
+  "receita_estabelecimentos": "<parquet: estabelecimentos ativos da Receita Federal, um por linha, com CNAE, município e opção pelo MEI>"
+ }
+}
