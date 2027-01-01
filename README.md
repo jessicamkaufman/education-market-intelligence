@@ -1,4 +1,6 @@
-# PRISMA: Education Market Intelligence
+# PRISMA — Viability & Opportunity Studies
+
+Education market intelligence, territorial analysis and strategic planning · Inteligência de mercado, análise territorial e planejamento estratégico educacional
 
 **[English](#english)** · **[Português](#português)**
 
@@ -6,9 +8,9 @@
 
 ![Viability dashboard of a municipality in Minas Gerais](docs/capturas/04-viabilidade.png)
 
-> **Portfolio demo.** InovaPro is a fictional private company. Its units, enrollments, students, results, rooms and guidelines are synthetic. Data on municipalities, jobs, businesses, tourism and competing schools is public. The recommendations show how the method works and are not valid for real decisions.
+> **Portfolio demo.** InovaPro is a fictional private company. Its units, enrollments, students, results, rooms and guidelines are synthetic. Data on municipalities, jobs, businesses, tourism and competing schools is public. The recommendations show how the method works and are not valid for real decisions. This public version includes only the new unit analysis.
 >
-> **Demonstração de portfólio.** A InovaPro é uma empresa privada fictícia. Suas unidades, matrículas, alunos, resultados, ambientes e diretrizes são sintéticos. Os dados de municípios, empregos, empresas, turismo e escolas concorrentes são públicos. As recomendações mostram como o método funciona e não valem para decisões reais.
+> **Demonstração de portfólio.** A InovaPro é uma empresa privada fictícia. Suas unidades, matrículas, alunos, resultados, ambientes e diretrizes são sintéticos. Os dados de municípios, empregos, empresas, turismo e escolas concorrentes são públicos. As recomendações mostram como o método funciona e não valem para decisões reais. Esta versão pública inclui somente a análise de novas unidades.
 
 ---
 
@@ -16,13 +18,26 @@
 
 ### Purpose
 
-Where should a vocational education company open its next unit, which courses should it offer there, and how large should the unit be? PRISMA answers these questions for a municipality by combining public data with the company's own network, and delivers the result as dashboards and a PowerPoint report.
+PRISMA is a platform for market intelligence, territorial analysis and strategic planning in education. It combines public data with an institution's own data to support decisions about where to operate, what to offer and with what structure.
 
-**Author: Jessica Marcela Kaufman.** I developed both the original application, built for a real institution, and this public demo. The demo keeps the problem and the analytical approach, and replaces all institutional data with a synthetic network that I modeled and generated with Python.
+**Author: Jessica Marcela Kaufman.** I developed both the original application, built for a real institution, and this public demo. The original covers several purposes of analysis. The demo makes one of them available, the analysis of new units, and replaces all institutional data with a synthetic network that I modeled and generated with Python.
 
 **Demo size:** 48 candidate municipalities, 34 municipalities with units, 36 fictional units, 97 courses in 11 segments, 9 dashboards and an 18-slide report.
 
-### Main features
+### Scope
+
+| Purpose of analysis | Question it supports | Original application | This demo |
+|---|---|---|---|
+| New units | Is the municipality viable for a new unit, and with which courses and structure? | In scope | **Available** |
+| Existing units | How is the unit performing, and which educational opportunities does it have? | In scope | Not available |
+| Mobile unit configuration | How should a mobile unit be set up? | In scope | Not available |
+| Territories for mobile units | Which municipalities and territories should mobile units serve? | In scope | Not available |
+| Educational portfolio | Where are the opportunities to expand the course portfolio? | In scope | Not available |
+| External assessment | Does the institution meet the requirements of external educational assessment instruments? | In scope | Not available |
+
+The home screen of the demo lists other purposes of analysis for context only. They cannot be opened in the public version.
+
+### Features available in this demo
 
 - **Territorial context:** demography, urban hierarchy, local economy and tourism.
 - **Labor market and economic activity:** jobs, median pay, hiring balance and establishments linked to the course portfolio.
@@ -64,8 +79,7 @@ Labels separate **public**, **simulated** and **calculated** values. The interfa
 
 | | Original application | This demo |
 |---|---|---|
-| Objects of study | New unit, mobile unit, existing unit, educational portfolio and assessment instruments | New unit only; the others appear on the home screen as not available |
-| Types of study | Individual, comparison and ranking | Individual |
+| Modes of study | Individual, comparison and ranking | Individual |
 | Settings | Custom weights and choice of periods | Fixed weights and periods |
 | Company data | Institutional databases | Synthetic network generated with Python |
 | Indicators | Public and internal | Public and synthetic; internal indicators without a synthetic equivalent were left out |
@@ -222,7 +236,7 @@ python ferramentas/validacao/gerar_relatorio.py
 | **Sensitivity analysis** | 500 simulated networks to measure the stability of each result |
 | **Synthetic data** | Coherent network with declared rules and a fixed seed |
 | **Automation** | Python scripts for the data and PowerPoint and HTML reports generated in one click |
-| **Market intelligence** | Viability, priority offer, competition and sizing combined to support expansion decisions |
+| **Market intelligence** | Labor market, economic activity, demand and competition combined into viability, priority offer and sizing, to support strategic planning |
 | **Data visualization and front-end** | Nine dashboards in HTML, CSS, JavaScript and SVG, without frameworks |
 
 ### Running locally
@@ -285,13 +299,26 @@ Related InovaPro projects: [Festival Conecta](https://github.com/jessicamkaufman
 
 ### Objetivo
 
-Onde uma empresa de educação profissional deve abrir a próxima unidade, quais cursos deve oferecer ali e de que tamanho a unidade precisa ser? O PRISMA responde a essas perguntas para um município, combinando dados públicos com a rede da própria empresa, e entrega o resultado em dashboards e em um relatório em PowerPoint.
+O PRISMA é uma plataforma de inteligência de mercado, análise territorial e planejamento estratégico educacional. Ele combina dados públicos com os dados da própria instituição para apoiar decisões sobre onde atuar, o que ofertar e com qual estrutura.
 
-**Autoria: Jessica Marcela Kaufman.** Desenvolvi tanto o aplicativo original, feito para uma instituição real, quanto esta demonstração pública. A demonstração mantém o problema e a abordagem analítica, e substitui todos os dados institucionais por uma rede sintética que modelei e gerei com Python.
+**Autoria: Jessica Marcela Kaufman.** Desenvolvi tanto o aplicativo original, feito para uma instituição real, quanto esta demonstração pública. O original contempla diversas finalidades de análise. A demonstração disponibiliza uma delas, a de novas unidades, e substitui todos os dados institucionais por uma rede sintética que modelei e gerei com Python.
 
 **Tamanho da demonstração:** 48 municípios candidatos, 34 municípios-sede, 36 unidades fictícias, 97 cursos em 11 segmentos, 9 dashboards e um relatório de 18 slides.
 
-### Principais funcionalidades
+### Escopo
+
+| Finalidade de análise | Pergunta que apoia | Aplicativo original | Esta demonstração |
+|---|---|---|---|
+| Novas unidades | O município é viável para uma nova unidade, e com quais cursos e estrutura? | Contemplada | **Disponível** |
+| Unidades existentes | Como está o desempenho da unidade e quais oportunidades educacionais ela tem? | Contemplada | Não disponível |
+| Configuração de unidades móveis | Como configurar uma unidade móvel? | Contemplada | Não disponível |
+| Territórios para unidades móveis | Em quais municípios e territórios as unidades móveis devem atuar? | Contemplada | Não disponível |
+| Portfólio educacional | Onde há oportunidades para expandir o portfólio de cursos? | Contemplada | Não disponível |
+| Avaliação externa | A instituição atende aos requisitos dos instrumentos externos de avaliação educacional? | Contemplada | Não disponível |
+
+A capa da demonstração mostra outras finalidades de análise só como contexto. Elas não podem ser abertas na versão pública.
+
+### Funcionalidades disponíveis nesta demonstração
 
 - **Contexto territorial:** demografia, hierarquia urbana, economia local e turismo.
 - **Mercado de trabalho e atividade econômica:** vínculos, remuneração mediana, saldo de empregos e estabelecimentos ligados ao portfólio de cursos.
@@ -315,8 +342,7 @@ As imagens estão na [seção em inglês](#screenshots) e na pasta [`docs/captur
 
 | | Aplicativo original | Esta demonstração |
 |---|---|---|
-| Objetos de estudo | Nova unidade, unidade móvel, unidade existente, portfólio educacional e instrumentos de avaliação | Só nova unidade; os demais aparecem na capa como não disponíveis |
-| Tipos de estudo | Individual, comparativo e ranking | Individual |
+| Modos de estudo | Individual, comparativo e ranking | Individual |
 | Configurações | Pesos personalizados e escolha de períodos | Pesos e períodos fixos |
 | Dados da empresa | Bases institucionais | Rede sintética gerada com Python |
 | Indicadores | Públicos e internos | Públicos e sintéticos; os internos sem equivalente sintético ficaram de fora |
@@ -473,7 +499,7 @@ python ferramentas/validacao/gerar_relatorio.py
 | **Análise de sensibilidade** | 500 redes simuladas para medir a estabilidade de cada resultado |
 | **Dados sintéticos** | Rede coerente, com regras declaradas e semente fixa |
 | **Automação** | Scripts Python para os dados e relatórios em PowerPoint e HTML gerados em um clique |
-| **Inteligência de mercado** | Viabilidade, oferta prioritária, concorrência e dimensionamento combinados para apoiar decisões de expansão |
+| **Inteligência de mercado** | Mercado de trabalho, atividade econômica, demanda e concorrência combinados em viabilidade, oferta prioritária e dimensionamento, para apoiar o planejamento estratégico |
 | **Visualização de dados e front-end** | Nove dashboards em HTML, CSS, JavaScript e SVG, sem frameworks |
 
 ### Como executar localmente
